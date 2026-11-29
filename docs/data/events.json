@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-29T13:17:28.543Z",
+ "generatedAt": "2026-11-29T23:25:33.058Z",
  "from": "2026-11-29",
  "to": "2026-12-30",
  "timezone": "Europe/Sofia",
- "count": 346,
+ "count": 367,
  "events": [
   {
    "date": "2026-11-11",
@@ -3007,6 +3007,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2527847",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Турска Супер лига",
+   "title": "Kasımpaşa – Göztepe",
+   "p": 1,
+   "venue": "Recep Tayyip Erdoğan Stadyumu",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "треньор Ст. Стоилов, Й. Арсов, Ц. Цветанов"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558506",
    "date": "2026-12-07",
@@ -3018,6 +3032,20 @@
    "venue": "",
    "round": "кръг 14",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2481893",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Датска Суперлига",
+   "title": "Viborg – Sønderjyske",
+   "p": 1,
+   "venue": "Energi Viborg Arena",
+   "round": "кръг 17",
+   "provisional": false,
+   "note": "Ст. Велков"
   },
   {
    "source": "football-data",
@@ -3345,6 +3373,48 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2553784",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "sport": "fut",
+   "comp": "Хонконгска Премиер лига",
+   "title": "Tai Po – Lee Man",
+   "p": 3,
+   "venue": "Tai Po Sports Ground",
+   "round": "кръг 11",
+   "provisional": false,
+   "note": "Б. Краев"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2511863",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "sport": "fut",
+   "comp": "Втора Бундеслига",
+   "title": "Hertha – Darmstadt",
+   "p": 3,
+   "venue": "Olympiastadion",
+   "round": "кръг 15",
+   "provisional": false,
+   "note": "Ф. Нюрнбергер"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2573434",
+   "date": "2026-12-12",
+   "time": "14:40",
+   "sport": "fut",
+   "comp": "Саудитска Про лига",
+   "title": "Neom – Al-Taawoun",
+   "p": 3,
+   "venue": "King Khalid Sport City Stadium",
+   "round": "кръг 15",
+   "provisional": false,
+   "note": "Марин Петков"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564782",
    "date": "2026-12-12",
@@ -3356,6 +3426,20 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2626090",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Galatasaray Volleyball – İstanbul BB",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 10",
+   "provisional": false,
+   "note": "Г. Сеганов, Кр. Алексов"
   },
   {
    "source": "football-data",
@@ -3475,6 +3559,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2626092",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Halkbank Ankara – Gaziantep Gençlik",
+   "p": 3,
+   "venue": "",
+   "round": "кръг 10",
+   "provisional": false,
+   "note": "М. Казийски, Д. Бърдаров · треньор Р. Стойчев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-559596",
    "date": "2026-12-12",
@@ -3499,6 +3597,20 @@
    "venue": "",
    "round": "кръг 15",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2490347",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Полска Екстракласа",
+   "title": "Cracovia – Lech Poznań",
+   "p": 3,
+   "venue": "Stadion Cracovii im Józefa Piłsudskiego",
+   "round": "кръг 18",
+   "provisional": false,
+   "note": "М. Минчев"
   },
   {
    "source": "football-data",
@@ -3538,6 +3650,48 @@
    "venue": "",
    "round": "кръг 13",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2489208",
+   "date": "2026-12-12",
+   "time": "19:45",
+   "sport": "fut",
+   "comp": "Нидерландска Ередивизи",
+   "title": "Heerenveen – Go Ahead Eagles",
+   "p": 3,
+   "venue": "Abe Lenstra Stadion",
+   "round": "кръг 16",
+   "provisional": false,
+   "note": "Хр. Петров"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2493640",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Израелска Премиер лига",
+   "title": "Beitar Jerusalem – Hapoel Tel-Aviv",
+   "p": 1,
+   "venue": "Teddy Stadium",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "А. Краев"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2493641",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Израелска Премиер лига",
+   "title": "Hapoel Haifa – Hapoel Be'er Sheva",
+   "p": 3,
+   "venue": "Sammy Ofer Stadium",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "Й. Стоянов"
   },
   {
    "source": "football-data",
@@ -3618,6 +3772,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2489201",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Нидерландска Ередивизи",
+   "title": "PEC Zwolle – Excelsior",
+   "p": 3,
+   "venue": "MAC³PARK Stadion",
+   "round": "кръг 16",
+   "provisional": false,
+   "note": "Ф. Кръстев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558498",
    "date": "2026-12-13",
@@ -3631,6 +3799,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2511871",
+   "date": "2026-12-13",
+   "time": "14:30",
+   "sport": "fut",
+   "comp": "Втора Бундеслига",
+   "title": "Osnabrück – St Pauli",
+   "p": 1,
+   "venue": "Bremer Brücke",
+   "round": "кръг 15",
+   "provisional": false,
+   "note": "Д. Митов"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564787",
    "date": "2026-12-13",
@@ -3642,6 +3824,20 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2527851",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "sport": "fut",
+   "comp": "Турска Супер лига",
+   "title": "Göztepe – Konyaspor",
+   "p": 1,
+   "venue": "Gürsel Aksel Stadyumu",
+   "round": "кръг 15",
+   "provisional": false,
+   "note": "треньор Ст. Стоилов, Й. Арсов, Ц. Цветанов"
   },
   {
    "source": "football-data",
@@ -3722,6 +3918,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2498418",
+   "date": "2026-12-13",
+   "time": "16:45",
+   "sport": "fut",
+   "comp": "Унгарска НБ I",
+   "title": "MTK Budapest – Debrecen",
+   "p": 3,
+   "venue": "Hidegkuti Nándor Stadion",
+   "round": "кръг 17",
+   "provisional": false,
+   "note": "Пл. Андреев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564781",
    "date": "2026-12-13",
@@ -3787,6 +3997,62 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2540010",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "AEK Athens – Volos",
+   "p": 3,
+   "venue": "Allwyn Arena",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "М. Георгиев"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2528984",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Турска Първа лига",
+   "title": "Boluspor – İstanbulspor",
+   "p": 1,
+   "venue": "Bolu Atatürk Stadyumu",
+   "round": "кръг 18",
+   "provisional": false,
+   "note": "И. Илиев-младши"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2528988",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Турска Първа лига",
+   "title": "Ankara Keçiörengücü – Mardin 1969",
+   "p": 3,
+   "venue": "Keçiören Aktepe Stadyumu",
+   "round": "кръг 18",
+   "provisional": false,
+   "note": "Здр. Димитров · треньор Ив. Петев"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2553988",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Полска ПлюсЛига",
+   "title": "Ślepsk Suwałki – Asseco Resovia",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 11",
+   "provisional": false,
+   "note": "А. Аспарухов"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564786",
    "date": "2026-12-13",
@@ -3798,6 +4064,20 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2540011",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "PAOK – Panathinaikos",
+   "p": 3,
+   "venue": "Toumba Stadium",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "К. Десподов"
   },
   {
    "source": "football-data",
@@ -3863,6 +4143,20 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2514052",
+   "date": "2026-12-13",
+   "time": "22:30",
+   "sport": "fut",
+   "comp": "Португалска Примейра",
+   "title": "Porto – Estrela Amadora",
+   "p": 3,
+   "venue": "Estádio do Dragão",
+   "round": "кръг 14",
+   "provisional": false,
+   "note": "Ат. Чернев"
   },
   {
    "source": "football-data",
@@ -4683,5 +4977,6 @@
    "round": "кръг 18",
    "provisional": false
   }
- ]
+ ],
+ "lastWeeklyCheck": "2026-11-30"
 }
