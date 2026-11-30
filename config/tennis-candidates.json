@@ -1,31 +1,5 @@
 [
  {
-  "extId": "ten-TFR7vCJf2JiYrzmr1pNV",
-  "date": "2026-11-15",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-15"
- },
- {
-  "extId": "ten-ITpNc5Xizp2sY2dZecpL",
-  "date": "2026-11-15",
-  "time": "1:05",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "L. Noskova (8) 2 1 . E. Svitolina (6) 6 6 . Finished: 1:05 SEMIFINALS INDIAN WELLS TENNIS ",
-  "provisional": false,
-  "ok": null,
-  "foundAt": "2026-11-15"
- },
- {
   "extId": "ten-IKwunv1P2Kek0X5bIR9I",
   "date": "2026-11-16",
   "time": "00:00",
@@ -336,5 +310,31 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-11-29"
+ },
+ {
+  "extId": "ten-zPxAl-Tv-MU2Uq-DlFWH",
+  "date": "2026-11-30",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-11-30"
+ },
+ {
+  "extId": "ten-BJqu0uUdNQjyx5HFqSL-",
+  "date": "2026-11-30",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "PARTNER Mercedes – Benz PARTNERS",
+  "p": 2,
+  "note": "dominant FAGE WTA Finals title runs 3m read 2w ago TOURNAMENT NEWS How it happened: andree",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-11-30"
  }
 ]
