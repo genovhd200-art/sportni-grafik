@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T03:45:01.694Z",
+ "generatedAt": "2026-12-04T01:46:05.515Z",
  "from": "2026-12-03",
  "to": "2027-01-03",
  "timezone": "Europe/Sofia",
- "count": 350,
+ "count": 362,
  "events": [
   {
    "date": "2026-11-11",
@@ -516,6 +516,36 @@
    "addedAt": "2026-11-25"
   },
   {
+   "source": "fill",
+   "extId": "bb-524615",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Balkan – Rilski Sportist",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217494",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pirin Razlog – Montana",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
+  },
+  {
    "source": "api-basketball",
    "extId": "bb-524616",
    "date": "2026-12-04",
@@ -557,6 +587,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-11-23"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217495",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Neftohimic Burgas – CSKA Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
   },
   {
    "source": "fill",
@@ -672,6 +717,36 @@
   },
   {
    "source": "fill",
+   "extId": "bb-535656",
+   "date": "2026-12-05",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Atlanta Hawks – Philadelphia 76ers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-535657",
+   "date": "2026-12-05",
+   "time": "04:30",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Dallas Mavericks – San Antonio Spurs",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
    "extId": "f1-2026-23-ThirdPractice",
    "date": "2026-12-05",
    "time": "12:30",
@@ -738,6 +813,21 @@
    "provisional": false,
    "via": "jolpica",
    "addedAt": "2026-11-23"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217422",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Slaviya Sofia W – Deya Volley W",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
   },
   {
    "source": "football-data",
@@ -855,6 +945,21 @@
    "venue": "",
    "round": "кръг 14",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217419",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Dragoman W – Maritsa Plovdiv W",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
   },
   {
    "source": "football-data",
@@ -1035,6 +1140,66 @@
    "addedAt": "2026-11-25"
   },
   {
+   "source": "fill",
+   "extId": "bb-524617",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev 2012 – CSKA Sofia",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524619",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Minyor – Spartak Pleven",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217420",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Levski Sofia W – Maritza 2022 W",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217496",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Deya Volley – Pernik",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
+  },
+  {
    "source": "football-data",
    "extId": "fd-559606",
    "date": "2026-12-05",
@@ -1104,6 +1269,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-11-25"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217498",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Lokomotiv Avia – Beroe",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-04"
   },
   {
    "source": "football-data",
@@ -4769,5 +4949,6 @@
    "round": "кръг 15",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-04"
 }

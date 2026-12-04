@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-02T22:20:35.435Z",
- "runDate": "2026-12-02",
+ "generatedAt": "2026-12-04T01:46:05.515Z",
+ "runDate": "2026-12-04",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-02",
+  "from": "2026-12-04",
   "to": "2026-12-13"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 122,
+   "count": 111,
    "error": null
   },
   {
@@ -34,25 +34,25 @@
   {
    "name": "thesportsdb · Купа на краля",
    "ok": true,
-   "count": 18,
+   "count": 0,
    "error": null
   },
   {
    "name": "thesportsdb · Купа на Италия",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
    "name": "thesportsdb · Купа на Германия",
    "ok": true,
-   "count": 4,
+   "count": 0,
    "error": null
   },
   {
    "name": "thesportsdb · Първа лига",
    "ok": true,
-   "count": 1,
+   "count": 7,
    "error": null
   },
   {
@@ -76,13 +76,13 @@
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 7,
+   "count": 19,
    "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
    "ok": true,
-   "count": 12,
+   "count": 5,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 36,
+   "count": 29,
    "error": null
   },
   {
@@ -106,19 +106,19 @@
   {
    "name": "БФВ волейбол",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 21,
+   "count": 10,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 1,
+   "count": 8,
    "error": null
   },
   {
@@ -129,222 +129,138 @@
   }
  ],
  "totals": {
-  "fromSources": 261,
-  "added": 15,
-  "tennisNew": 3,
-  "tennisPending": 31
+  "fromSources": 225,
+  "added": 12,
+  "tennisNew": 2,
+  "tennisPending": 32
  },
  "added": [
   {
-   "extId": "bb-519847",
-   "date": "2026-12-03",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Dallas Mavericks – Orlando Magic",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519848",
-   "date": "2026-12-03",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Milwaukee Bucks – New York Knicks",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519849",
-   "date": "2026-12-03",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "New Orleans Pelicans – Los Angeles Lakers",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519850",
-   "date": "2026-12-03",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Oklahoma City Thunder – Brooklyn Nets",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519856",
-   "date": "2026-12-03",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "San Antonio Spurs – Toronto Raptors",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519851",
-   "date": "2026-12-03",
-   "time": "04:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Phoenix Suns – Sacramento Kings",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519852",
-   "date": "2026-12-03",
-   "time": "05:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Los Angeles Clippers – Minnesota Timberwolves",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-524614",
-   "date": "2026-12-03",
-   "time": "18:30",
+   "extId": "bb-524615",
+   "date": "2026-12-04",
+   "time": "18:00",
    "sport": "bas",
    "comp": "NBL",
-   "title": "Shumen – Polytechnica",
+   "title": "Balkan – Rilski Sportist",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-524618",
-   "date": "2026-12-03",
+   "extId": "vb-217494",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pirin Razlog – Montana",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "vb-217495",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Neftohimic Burgas – CSKA Sofia",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "bb-535656",
+   "date": "2026-12-05",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Atlanta Hawks – Philadelphia 76ers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-535657",
+   "date": "2026-12-05",
+   "time": "04:30",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Dallas Mavericks – San Antonio Spurs",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "vb-217422",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Slaviya Sofia W – Deya Volley W",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "vb-217419",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Dragoman W – Maritsa Plovdiv W",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "bb-524617",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev 2012 – CSKA Sofia",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-524619",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Minyor – Spartak Pleven",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "vb-217420",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Levski Sofia W – Maritza 2022 W",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "vb-217496",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Deya Volley – Pernik",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "vb-217498",
+   "date": "2026-12-05",
    "time": "19:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Botev Academic – Lok. Plovdiv",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "sdb-2611810",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Cherno More – BC Balkan Botevgrad",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611811",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Lokomotiv Plovdiv – BC Minyor 2015",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611812",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Spartak Pleven – BC Botev Vratsa",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611813",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "Yambol – BC Beroe",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611814",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC CSKA Sofia – BC Levski Sofia",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611815",
-   "date": "2026-12-13",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Rilski Sportist – BC Shumen",
-   "via": "thesportsdb"
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Lokomotiv Avia – Beroe",
+   "via": "api-volleyball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-erW-_R-U_Y0i7GSKRvLf",
-   "date": "2026-12-02",
-   "time": "00:00",
-   "comp": "Тенис",
-   "title": "Росица Денчева — мач"
-  },
-  {
-   "extId": "ten-xYw91pi7MUfeW53cwsBt",
-   "date": "2026-12-02",
+   "extId": "ten-R4eZN87hXqo400ndJuDg",
+   "date": "2026-12-04",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   },
   {
-   "extId": "ten-Tb8YpHBbn0GZFnJrkJU9",
-   "date": "2026-12-02",
+   "extId": "ten-chVQEnsgBrA3-yx0FRzn",
+   "date": "2026-12-04",
    "time": "00:00",
    "comp": "Тенис",
    "title": "PARTNER Mercedes – Benz PARTNERS"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-02",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-02"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-02"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-02"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-02"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-02"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-03"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-03"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-03"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-03"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-03"
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "links": [
