@@ -13,19 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-MoNnjFRn_JhMjflFvF75",
-  "date": "2026-11-20",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-20"
- },
- {
   "extId": "ten-b1S1fv6KWgMG3T9UuMh2",
   "date": "2026-11-21",
   "time": "00:00",
@@ -388,5 +375,31 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-04"
+ },
+ {
+  "extId": "ten-Y8BC8FfO1awKGSf8RQP4",
+  "date": "2026-12-05",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-05"
+ },
+ {
+  "extId": "ten-J2KOzp92wuXhrrdO5DS3",
+  "date": "2026-12-05",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "PARTNER Mercedes – Benz PARTNERS",
+  "p": 2,
+  "note": "ked days in the desert 7m read 2w ago TOURNAMENT NEWS 'I wouldn’t be surprised if one day ",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-05"
  }
 ]

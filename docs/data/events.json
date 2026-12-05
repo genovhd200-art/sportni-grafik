@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-04T05:24:34.892Z",
+ "generatedAt": "2026-12-05T08:39:00.026Z",
  "from": "2026-12-04",
  "to": "2027-01-04",
  "timezone": "Europe/Sofia",
- "count": 329,
+ "count": 336,
  "events": [
   {
    "date": "2026-11-11",
@@ -744,6 +744,51 @@
    "addedAt": "2026-11-25"
   },
   {
+   "source": "fill",
+   "extId": "bb-524617",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev 2012 – CSKA Sofia",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524619",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Minyor – Spartak Pleven",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217496",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Deya Volley – Pernik",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-05"
+  },
+  {
    "source": "football-data",
    "extId": "fd-559606",
    "date": "2026-12-05",
@@ -813,6 +858,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-11-25"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217498",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Lokomotiv Avia – Beroe",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-05"
   },
   {
    "source": "football-data",
@@ -960,6 +1020,36 @@
    "addedAt": "2026-11-23"
   },
   {
+   "source": "fill",
+   "extId": "bb-535658",
+   "date": "2026-12-06",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Detroit Pistons – Boston Celtics",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-535659",
+   "date": "2026-12-06",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Portland Trail Blazers – Memphis Grizzlies",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-05"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558499",
    "date": "2026-12-06",
@@ -971,6 +1061,21 @@
    "venue": "",
    "round": "кръг 14",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217421",
+   "date": "2026-12-06",
+   "time": "13:30",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "CSKA Sofia W – CPVC Volley W",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-05"
   },
   {
    "source": "football-data",
@@ -4478,5 +4583,6 @@
    "round": "кръг 15",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-05"
 }
