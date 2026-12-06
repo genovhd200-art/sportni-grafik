@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-29T23:25:33.057Z",
- "runDate": "2026-11-30",
+ "generatedAt": "2026-12-06T23:29:29.304Z",
+ "runDate": "2026-12-07",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-13"
+  "from": "2026-12-14",
+  "to": "2026-12-20"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 66,
+   "count": 41,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
   {
    "name": "Гръцка Супер лига",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": null
   },
   {
@@ -40,13 +40,13 @@
   {
    "name": "Датска Суперлига",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Полска Екстракласа",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "Турска Супер лига",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -142,14 +142,14 @@
   {
    "name": "Полска ПлюсЛига",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "Руска Суперлига (волейбол)",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Руска Суперлига (волейбол): Руска Суперлига (волейбол): изчерпан лимит (429)"
   },
   {
    "name": "weekly-scrape",
@@ -159,8 +159,8 @@
   }
  ],
  "totals": {
-  "fromSources": 87,
-  "inTable": 66,
+  "fromSources": 62,
+  "inTable": 41,
   "added": 21,
   "moved": 0,
   "dropped": 0,
@@ -168,192 +168,192 @@
  },
  "added": [
   {
-   "extId": "sdb-2540010",
-   "date": "2026-12-13",
+   "extId": "sdb-2540014",
+   "date": "2026-12-14",
    "time": "19:00",
    "sport": "fut",
    "comp": "Гръцка Супер лига",
-   "title": "AEK Athens – Volos",
+   "title": "Kifisia – OFI",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2540011",
-   "date": "2026-12-13",
+   "extId": "sdb-2540019",
+   "date": "2026-12-19",
    "time": "19:30",
    "sport": "fut",
    "comp": "Гръцка Супер лига",
-   "title": "PAOK – Panathinaikos",
+   "title": "Asteras Tripolis – PAOK",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2489201",
-   "date": "2026-12-12",
+   "extId": "sdb-2540023",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "Kifisia – Atromitos",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2540020",
+   "date": "2026-12-20",
+   "time": "19:30",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "Aris – AEK Athens",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2489213",
+   "date": "2026-12-19",
    "time": "22:00",
    "sport": "fut",
    "comp": "Нидерландска Ередивизи",
-   "title": "PEC Zwolle – Excelsior",
+   "title": "Utrecht – Heerenveen",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2489208",
-   "date": "2026-12-12",
-   "time": "19:45",
+   "extId": "sdb-2489211",
+   "date": "2026-12-20",
+   "time": "21:00",
    "sport": "fut",
    "comp": "Нидерландска Ередивизи",
-   "title": "Heerenveen – Go Ahead Eagles",
+   "title": "PSV Eindhoven – PEC Zwolle",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2493640",
-   "date": "2026-12-12",
+   "extId": "sdb-2493646",
+   "date": "2026-12-19",
    "time": "20:00",
    "sport": "fut",
    "comp": "Израелска Премиер лига",
-   "title": "Beitar Jerusalem – Hapoel Tel-Aviv",
+   "title": "Hapoel Be'er Sheva – Hapoel Ramat Gan",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2493641",
-   "date": "2026-12-12",
+   "extId": "sdb-2493650",
+   "date": "2026-12-19",
    "time": "20:00",
    "sport": "fut",
    "comp": "Израелска Премиер лига",
-   "title": "Hapoel Haifa – Hapoel Be'er Sheva",
+   "title": "Hapoel Tel-Aviv – Hapoel Haifa",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2481893",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Датска Суперлига",
-   "title": "Viborg – Sønderjyske",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2490347",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Полска Екстракласа",
-   "title": "Cracovia – Lech Poznań",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2498418",
-   "date": "2026-12-13",
-   "time": "16:45",
+   "extId": "sdb-2498424",
+   "date": "2026-12-19",
+   "time": "17:00",
    "sport": "fut",
    "comp": "Унгарска НБ I",
-   "title": "MTK Budapest – Debrecen",
+   "title": "Debrecen – Paks",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2511863",
-   "date": "2026-12-12",
+   "extId": "sdb-2511878",
+   "date": "2026-12-19",
    "time": "14:00",
    "sport": "fut",
    "comp": "Втора Бундеслига",
-   "title": "Hertha – Darmstadt",
+   "title": "St Pauli – Hertha",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2511871",
-   "date": "2026-12-13",
+   "extId": "sdb-2511877",
+   "date": "2026-12-20",
    "time": "14:30",
    "sport": "fut",
    "comp": "Втора Бундеслига",
-   "title": "Osnabrück – St Pauli",
+   "title": "Darmstadt – Greuther Fürth",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2527847",
-   "date": "2026-12-07",
+   "extId": "sdb-2527866",
+   "date": "2026-12-18",
    "time": "19:00",
    "sport": "fut",
    "comp": "Турска Супер лига",
-   "title": "Kasımpaşa – Göztepe",
+   "title": "Amed – Göztepe",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2527851",
-   "date": "2026-12-13",
-   "time": "15:00",
-   "sport": "fut",
-   "comp": "Турска Супер лига",
-   "title": "Göztepe – Konyaspor",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2528984",
-   "date": "2026-12-13",
+   "extId": "sdb-2528994",
+   "date": "2026-12-20",
    "time": "19:00",
    "sport": "fut",
    "comp": "Турска Първа лига",
-   "title": "Boluspor – İstanbulspor",
+   "title": "İstanbulspor – Sivasspor",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2528988",
-   "date": "2026-12-13",
+   "extId": "sdb-2528997",
+   "date": "2026-12-20",
    "time": "19:00",
    "sport": "fut",
    "comp": "Турска Първа лига",
-   "title": "Ankara Keçiörengücü – Mardin 1969",
+   "title": "Mardin 1969 – Pendikspor",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2514052",
-   "date": "2026-12-13",
-   "time": "22:30",
+   "extId": "sdb-2514068",
+   "date": "2026-12-20",
+   "time": "18:00",
    "sport": "fut",
    "comp": "Португалска Примейра",
-   "title": "Porto – Estrela Amadora",
+   "title": "Estrela Amadora – Marítimo",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2573434",
-   "date": "2026-12-12",
-   "time": "14:40",
+   "extId": "sdb-2573440",
+   "date": "2026-12-18",
+   "time": "19:30",
    "sport": "fut",
    "comp": "Саудитска Про лига",
-   "title": "Neom – Al-Taawoun",
+   "title": "Al-Taawoun – Al-Faisaly",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2553784",
-   "date": "2026-12-12",
+   "extId": "sdb-2553789",
+   "date": "2026-12-19",
    "time": "09:00",
    "sport": "fut",
    "comp": "Хонконгска Премиер лига",
-   "title": "Tai Po – Lee Man",
+   "title": "Eastern SC – Lee Man",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626090",
-   "date": "2026-12-12",
+   "extId": "sdb-2626094",
+   "date": "2026-12-19",
    "time": "15:00",
    "sport": "vol",
    "comp": "Турска Ефелер лига",
-   "title": "Galatasaray Volleyball – İstanbul BB",
+   "title": "Alanya Belediyespor – Halkbank Ankara",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626092",
-   "date": "2026-12-12",
-   "time": "18:00",
+   "extId": "sdb-2626096",
+   "date": "2026-12-19",
+   "time": "15:30",
    "sport": "vol",
    "comp": "Турска Ефелер лига",
-   "title": "Halkbank Ankara – Gaziantep Gençlik",
+   "title": "İstanbul BB – Spor Toto",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2553988",
-   "date": "2026-12-13",
-   "time": "19:00",
+   "extId": "sdb-2553994",
+   "date": "2026-12-18",
+   "time": "18:30",
    "sport": "vol",
    "comp": "Полска ПлюсЛига",
-   "title": "Ślepsk Suwałki – Asseco Resovia",
+   "title": "Cuprum Stilon Gorzów – Ślepsk Suwałki",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2553991",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "sport": "vol",
+   "comp": "Полска ПлюсЛига",
+   "title": "Bogdanka LUK Lublin – Projekt Warsaw",
    "source": "thesportsdb"
   }
  ],

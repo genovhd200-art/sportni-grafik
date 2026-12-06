@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-11-30",
- "lastRunAt": "01:25",
+ "lastRun": "2026-12-07",
+ "lastRunAt": "01:29",
  "lastWindow": {
-  "from": "2026-12-07",
-  "to": "2026-12-13"
+  "from": "2026-12-14",
+  "to": "2026-12-20"
  },
  "lastTotals": {
-  "fromSources": 87,
-  "inTable": 66,
+  "fromSources": 62,
+  "inTable": 41,
   "added": 21,
   "moved": 0,
   "dropped": 0,
