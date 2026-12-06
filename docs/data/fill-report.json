@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-05T08:39:00.026Z",
- "runDate": "2026-12-05",
+ "generatedAt": "2026-12-06T08:22:56.561Z",
+ "runDate": "2026-12-06",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-05",
+  "from": "2026-12-06",
   "to": "2026-12-13"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 107,
+   "count": 82,
    "error": null
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "thesportsdb · Първа лига",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null
   },
   {
    "name": "thesportsdb · МЛС",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": null
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "thesportsdb · Формула 2",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
@@ -100,25 +100,25 @@
   {
    "name": "jolpica · Формула 1",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": null
   },
   {
    "name": "БФВ волейбол",
    "ok": true,
-   "count": 8,
+   "count": 5,
    "error": null
   },
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 7,
+   "count": 2,
    "error": null
   },
   {
@@ -129,118 +129,48 @@
   }
  ],
  "totals": {
-  "fromSources": 194,
-  "added": 7,
+  "fromSources": 157,
+  "added": 2,
   "tennisNew": 2,
-  "tennisPending": 32
+  "tennisPending": 33
  },
  "added": [
   {
-   "extId": "bb-524617",
-   "date": "2026-12-05",
-   "time": "18:00",
+   "extId": "bb-535631",
+   "date": "2026-12-07",
+   "time": "01:00",
    "sport": "bas",
-   "comp": "NBL",
-   "title": "Botev 2012 – CSKA Sofia",
+   "comp": "NBA",
+   "title": "New York Knicks – Washington Wizards",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-524619",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Minyor – Spartak Pleven",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "vb-217496",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "Deya Volley – Pernik",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "vb-217498",
-   "date": "2026-12-05",
+   "extId": "vb-217418",
+   "date": "2026-12-07",
    "time": "19:00",
    "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "Lokomotiv Avia – Beroe",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "bb-535658",
-   "date": "2026-12-06",
-   "time": "02:30",
-   "sport": "bas",
-   "comp": "NBA Cup",
-   "title": "Detroit Pistons – Boston Celtics",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-535659",
-   "date": "2026-12-06",
-   "time": "05:00",
-   "sport": "bas",
-   "comp": "NBA Cup",
-   "title": "Portland Trail Blazers – Memphis Grizzlies",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "vb-217421",
-   "date": "2026-12-06",
-   "time": "13:30",
-   "sport": "vol",
    "comp": "Superliga Women",
-   "title": "CSKA Sofia W – CPVC Volley W",
+   "title": "Minyor Pernik W – Stoychev-Kaziyski W",
    "via": "api-volleyball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-Y8BC8FfO1awKGSf8RQP4",
-   "date": "2026-12-05",
+   "extId": "ten-O1pXYn6P_I0xs8kwrDmP",
+   "date": "2026-12-06",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   },
   {
-   "extId": "ten-J2KOzp92wuXhrrdO5DS3",
-   "date": "2026-12-05",
+   "extId": "ten-4FobVbD6oCGFcGpllQx6",
+   "date": "2026-12-06",
    "time": "00:00",
    "comp": "Тенис",
    "title": "PARTNER Mercedes – Benz PARTNERS"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-05",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-05"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-05"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-05"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-05"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-05"
-    }
-   ]
-  },
   {
    "date": "2026-12-06",
    "links": [

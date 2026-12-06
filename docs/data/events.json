@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-05T13:15:56.324Z",
+ "generatedAt": "2026-12-06T08:22:56.562Z",
  "from": "2026-12-05",
  "to": "2027-01-05",
  "timezone": "Europe/Sofia",
- "count": 323,
+ "count": 325,
  "events": [
   {
    "date": "2026-11-11",
@@ -1027,6 +1027,21 @@
   },
   {
    "source": "fill",
+   "extId": "bb-535631",
+   "date": "2026-12-07",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "New York Knicks – Washington Wizards",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2633722",
    "date": "2026-12-07",
    "time": "02:00",
@@ -1069,6 +1084,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-11-30"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217418",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Superliga Women",
+   "title": "Minyor Pernik W – Stoychev-Kaziyski W",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-06"
   },
   {
    "source": "football-data",
@@ -4380,5 +4410,6 @@
    "round": "кръг 20",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-06"
 }
