@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-12-06",
- "lastRunAt": "10:00",
+ "lastRun": "2026-12-07",
+ "lastRunAt": "10:47",
  "lastWindow": {
-  "from": "2026-12-06",
-  "to": "2026-12-13"
+  "from": "2026-12-07",
+  "to": "2026-12-20"
  },
  "lastTotals": {
-  "fromSources": 157,
-  "added": 2,
+  "fromSources": 245,
+  "added": 70,
   "tennisNew": 2,
   "tennisPending": 33
  }

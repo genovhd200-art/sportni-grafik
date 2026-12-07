@@ -13,32 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-d5POTcFWfdJY2nYi9h_M",
-  "date": "2026-11-22",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-22"
- },
- {
-  "extId": "ten-Z_xkDIlXM4COOxzRffau",
-  "date": "2026-11-22",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "PARTNER Mercedes – Benz PARTNERS",
-  "p": 2,
-  "note": "d Shriver make the case for andreeva and Svitolina at the FAGE WTA Finals 4m read 1w ago P",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-22"
- },
- {
   "extId": "ten-aq010rUFZHTCzHnU5OZL",
   "date": "2026-11-23",
   "time": "00:00",
@@ -401,5 +375,31 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-06"
+ },
+ {
+  "extId": "ten-9cvO3h2tR5csIBVTKxB2",
+  "date": "2026-12-07",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-07"
+ },
+ {
+  "extId": "ten-_i6zVz1hFC2ZqXv3J5Fz",
+  "date": "2026-12-07",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "PARTNER Mercedes – Benz PARTNERS",
+  "p": 2,
+  "note": "ked days in the desert 7m read 2w ago TOURNAMENT NEWS 'I wouldn’t be surprised if one day ",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-07"
  }
 ]
