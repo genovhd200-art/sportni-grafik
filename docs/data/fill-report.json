@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-07T09:15:27.916Z",
- "runDate": "2026-12-07",
+ "generatedAt": "2026-12-08T11:36:38.104Z",
+ "runDate": "2026-12-08",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-07",
+  "from": "2026-12-08",
   "to": "2026-12-20"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 107,
+   "count": 104,
    "error": null
   },
   {
@@ -57,9 +57,9 @@
   },
   {
    "name": "thesportsdb · МЛС",
-   "ok": false,
-   "count": 0,
-   "error": "МЛС: МЛС: изчерпан лимит (429)"
+   "ok": true,
+   "count": 2,
+   "error": null
   },
   {
    "name": "thesportsdb · Лига на нациите",
@@ -76,7 +76,7 @@
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 6,
+   "count": 29,
    "error": null
   },
   {
@@ -99,9 +99,9 @@
   },
   {
    "name": "jolpica · Формула 1",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Jolpica 2026: HTTP 530"
   },
   {
    "name": "БФВ волейбол",
@@ -112,13 +112,13 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 10,
+   "count": 6,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -129,685 +129,219 @@
   }
  ],
  "totals": {
-  "fromSources": 245,
-  "added": 70,
+  "fromSources": 260,
+  "added": 21,
   "tennisNew": 2,
   "tennisPending": 33
  },
  "added": [
   {
-   "extId": "bb-535638",
-   "date": "2026-12-08",
-   "time": "03:00",
+   "extId": "bb-535994",
+   "date": "2026-12-09",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "NBA",
-   "title": "New Orleans Pelicans – Golden State Warriors",
+   "comp": "NBA Cup",
+   "title": "Atlanta Hawks – Boston Celtics",
    "via": "api-basketball"
   },
   {
-   "extId": "el-E2026_161",
-   "date": "2026-12-15",
-   "time": "19:00",
+   "extId": "bb-535995",
+   "date": "2026-12-09",
+   "time": "04:30",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Maccabi – Zalgiris",
-   "via": "euroleague"
+   "comp": "NBA Cup",
+   "title": "Memphis Grizzlies – San Antonio Spurs",
+   "via": "api-basketball"
   },
   {
-   "extId": "el-U2026_160",
-   "date": "2026-12-15",
-   "time": "19:00",
+   "extId": "sdb-2602002",
+   "date": "2026-12-14",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Еврокъп",
-   "title": "Balkan – Roma",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "San Antonio Spurs – Los Angeles Clippers",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_169",
-   "date": "2026-12-15",
-   "time": "19:15",
+   "extId": "sdb-2602003",
+   "date": "2026-12-14",
+   "time": "04:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Efes – Partizan",
-   "via": "euroleague"
-  },
-  {
-   "extId": "bvf-65-2026-12-15-levski-sofia-montanavolley",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Levski-Sofia – Montana Volley",
-   "via": "bvf"
-  },
-  {
-   "extId": "sdb-2646261",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "CE Europa – Málaga",
+   "comp": "НБА",
+   "title": "Sacramento Kings – New Orleans Pelicans",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2646262",
+   "extId": "sdb-2602004",
    "date": "2026-12-15",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Zamora – Real Betis",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_164",
-   "date": "2026-12-15",
-   "time": "21:15",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Fenerbahce – Hapoel",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Orlando Magic – Philadelphia 76ers",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_163",
+   "extId": "sdb-2602005",
    "date": "2026-12-15",
-   "time": "21:30",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Virtus – ASVEL",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Detroit Pistons – Brooklyn Nets",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_162",
+   "extId": "sdb-2602006",
    "date": "2026-12-15",
-   "time": "21:30",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Valencia – Dubai",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2625267",
-   "date": "2026-12-15",
-   "time": "21:45",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Liverpool – Bournemouth",
+   "comp": "НБА",
+   "title": "Charlotte Hornets – Toronto Raptors",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2625268",
-   "date": "2026-12-15",
-   "time": "21:45",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Manchester City – Bradford City",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2625269",
-   "date": "2026-12-15",
-   "time": "21:45",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Crystal Palace – Sunderland",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2625490",
-   "date": "2026-12-15",
-   "time": "21:45",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Fleetwood Town – Everton",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_166",
-   "date": "2026-12-15",
-   "time": "21:45",
+   "extId": "sdb-2602015",
+   "date": "2026-12-16",
+   "time": "03:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Real – Bayern",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Cleveland Cavaliers – San Antonio Spurs",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_165",
-   "date": "2026-12-15",
-   "time": "21:45",
+   "extId": "sdb-2602016",
+   "date": "2026-12-16",
+   "time": "06:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Paris – Olympiacos",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2646263",
-   "date": "2026-12-15",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Real Zaragoza – Barcelona",
+   "comp": "НБА",
+   "title": "Portland Trail Blazers – Denver Nuggets",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2646264",
-   "date": "2026-12-15",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Cartagena – Sevilla",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646265",
-   "date": "2026-12-15",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Antequera – Villarreal",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2599709",
-   "date": "2026-12-15",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на Италия",
-   "title": "Bologna – Palermo",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "bvf-65-2026-12-16-pirin-neftohimik2010",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Pirin – Neftohimik 2010",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2026-12-16-lokomotivavia-dunav",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Lokomotiv Avia – Dunav",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2026-12-16-slavia-metalurg",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Slavia – Metalurg",
-   "via": "bvf"
-  },
-  {
-   "extId": "el-E2026_167",
-   "date": "2026-12-16",
-   "time": "19:00",
+   "extId": "sdb-2602017",
+   "date": "2026-12-17",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Besiktas – Milan",
-   "via": "euroleague"
-  },
-  {
-   "extId": "bvf-65-2026-12-16-deyasport-cska",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Deya Sport – CSKA",
-   "via": "bvf"
-  },
-  {
-   "extId": "sdb-2646266",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Girona – Deportivo Alavés",
+   "comp": "НБА",
+   "title": "Boston Celtics – Washington Wizards",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2646267",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Castellón – Albacete",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646268",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Reus FC Reddis – Real Sociedad",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_170",
-   "date": "2026-12-16",
-   "time": "21:15",
+   "extId": "sdb-2602018",
+   "date": "2026-12-17",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Panathinaikos – Crvena",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Charlotte Hornets – Los Angeles Clippers",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_168",
-   "date": "2026-12-16",
-   "time": "21:30",
+   "extId": "sdb-2602019",
+   "date": "2026-12-17",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Baskonia – Barca",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2646269",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Mirandés – Deportivo de A Coruña",
+   "comp": "НБА",
+   "title": "Detroit Pistons – Phoenix Suns",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2646270",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Rayo Majadahonda – Osasuna",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646271",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Sant Andreu – Valencia",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646272",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "FC Andorra – Tenerife",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646273",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Arosa – Atlético Madrid",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2605681",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на Италия",
-   "title": "Napoli – Fiorentina",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646274",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Cádiz – Sporting de Gijón",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_171",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Hapoel – Zalgiris",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_173",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Fenerbahce – Maccabi",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_172",
-   "date": "2026-12-17",
-   "time": "21:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "ASVEL – Dubai",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_174",
-   "date": "2026-12-17",
-   "time": "21:45",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Real – Valencia",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2594709",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Monaco – Lincoln Red Imps",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594714",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Ajax – Getafe",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594718",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Braga – Egnatia",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594726",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "FC Midtjylland – Hajduk Split",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594730",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "FC Nordsjælland – KuPS",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594737",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Twente – Kairat Almaty",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594741",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Atalanta – Mjällby",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594747",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Crvena Zvezda – Trabzonspor",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594750",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Lugano – Sint-Truiden",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594755",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Panathinaikos – Brighton and Hove Albion",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594758",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Gent – Brann",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594761",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Universitatea Craiova – FC Copenhagen",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594775",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "CSKA Sofia – Thun",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594784",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Jablonec – Iberia 1999",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594795",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Inter Club d'Escaldes – AGF Aarhus",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594799",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Borac Banja Luka – Riga FC",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594800",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Pafos – Heart of Midlothian",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2594806",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Лига на конференциите",
-   "title": "Kauno Žalgiris – Freiburg",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646275",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Granada – Athletic Bilbao",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2646276",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Real Ávila – Real Madrid",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_176",
+   "extId": "sdb-2602030",
    "date": "2026-12-18",
-   "time": "19:30",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Efes – Milan",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Indiana Pacers – Portland Trail Blazers",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_180",
+   "extId": "sdb-2602031",
    "date": "2026-12-18",
-   "time": "20:30",
+   "time": "02:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Olympiacos – Partizan",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Philadelphia 76ers – Dallas Mavericks",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_179",
+   "extId": "sdb-2602032",
    "date": "2026-12-18",
-   "time": "21:00",
+   "time": "04:00",
    "sport": "bas",
-   "comp": "Евролига",
-   "title": "Bayern – Panathinaikos",
-   "via": "euroleague"
+   "comp": "НБА",
+   "title": "Denver Nuggets – Atlanta Hawks",
+   "via": "thesportsdb"
   },
   {
-   "extId": "el-E2026_177",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Baskonia – Paris",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_175",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Crvena – Besiktas",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_178",
-   "date": "2026-12-18",
-   "time": "21:45",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Barca – Virtus",
-   "via": "euroleague"
-  },
-  {
-   "extId": "bvf-65-2026-12-19-cska-lokomotivavia",
+   "extId": "sdb-2602033",
    "date": "2026-12-19",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "CSKA – Lokomotiv Avia",
-   "via": "bvf"
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Washington Wizards – New York Knicks",
+   "via": "thesportsdb"
   },
   {
-   "extId": "bvf-65-2026-12-20-dunav-slavia",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Dunav – Slavia",
-   "via": "bvf"
+   "extId": "sdb-2602034",
+   "date": "2026-12-19",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Charlotte Hornets – Oklahoma City Thunder",
+   "via": "thesportsdb"
   },
   {
-   "extId": "bvf-65-2026-12-20-montanavolley-deyasport",
+   "extId": "sdb-2602035",
+   "date": "2026-12-19",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Miami Heat – Los Angeles Clippers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602046",
    "date": "2026-12-20",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Montana Volley – Deya Sport",
-   "via": "bvf"
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Atlanta Hawks – Orlando Magic",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602047",
+   "date": "2026-12-20",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Dallas Mavericks – Chicago Bulls",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602048",
+   "date": "2026-12-20",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Denver Nuggets – Los Angeles Lakers",
+   "via": "thesportsdb"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-9cvO3h2tR5csIBVTKxB2",
-   "date": "2026-12-07",
+   "extId": "ten-HClyKq7dJcFWrk_sYsyF",
+   "date": "2026-12-08",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   },
   {
-   "extId": "ten-_i6zVz1hFC2ZqXv3J5Fz",
-   "date": "2026-12-07",
+   "extId": "ten-FS1gQtnoUDTrpeX-R21H",
+   "date": "2026-12-08",
    "time": "00:00",
    "comp": "Тенис",
    "title": "PARTNER Mercedes – Benz PARTNERS"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-07",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-07"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-07"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-07"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-07"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-07"
-    }
-   ]
-  },
   {
    "date": "2026-12-08",
    "links": [
