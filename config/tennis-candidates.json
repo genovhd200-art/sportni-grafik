@@ -13,32 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-JSh2F8QzZ9RSkve7WuBK",
-  "date": "2026-11-24",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-24"
- },
- {
-  "extId": "ten-LosHbv2RjsEbLZIWpmqY",
-  "date": "2026-11-24",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "PARTNER Mercedes – Benz PARTNERS",
-  "p": 2,
-  "note": "d Shriver make the case for andreeva and Svitolina at the FAGE WTA Finals 4m read 1w ago P",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-24"
- },
- {
   "extId": "ten-F_tMsnxwCk2s026nXu07",
   "date": "2026-11-25",
   "time": "00:00",
@@ -401,5 +375,18 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-08"
+ },
+ {
+  "extId": "ten-GraZ1y5PdZ80PMVIXkTt",
+  "date": "2026-12-09",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-09"
  }
 ]

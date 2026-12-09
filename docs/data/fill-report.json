@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-08T11:36:38.104Z",
- "runDate": "2026-12-08",
+ "generatedAt": "2026-12-09T12:18:10.594Z",
+ "runDate": "2026-12-09",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-08",
+  "from": "2026-12-09",
   "to": "2026-12-20"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 104,
+   "count": 95,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "name": "thesportsdb · Купа на Германия",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Купа на Германия: Купа на Германия: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · Първа лига",
@@ -57,9 +57,9 @@
   },
   {
    "name": "thesportsdb · МЛС",
-   "ok": true,
-   "count": 2,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "МЛС: МЛС: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Лига на нациите",
@@ -75,15 +75,15 @@
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": true,
-   "count": 29,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "НБА: НБА: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · НБЛ",
-   "ok": false,
-   "count": 0,
-   "error": "НБЛ: НБЛ: изчерпан лимит (429)"
+   "ok": true,
+   "count": 12,
+   "error": null
   },
   {
    "name": "thesportsdb · Формула 2",
@@ -94,14 +94,14 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 62,
+   "count": 56,
    "error": null
   },
   {
    "name": "jolpica · Формула 1",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Jolpica 2026: HTTP 530"
+   "error": null
   },
   {
    "name": "БФВ волейбол",
@@ -112,7 +112,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 6,
+   "count": 2,
    "error": null
   },
   {
@@ -129,244 +129,77 @@
   }
  ],
  "totals": {
-  "fromSources": 260,
-  "added": 21,
-  "tennisNew": 2,
-  "tennisPending": 33
+  "fromSources": 229,
+  "added": 6,
+  "tennisNew": 1,
+  "tennisPending": 32
  },
  "added": [
   {
-   "extId": "bb-535994",
-   "date": "2026-12-09",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "NBA Cup",
-   "title": "Atlanta Hawks – Boston Celtics",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-535995",
-   "date": "2026-12-09",
-   "time": "04:30",
-   "sport": "bas",
-   "comp": "NBA Cup",
-   "title": "Memphis Grizzlies – San Antonio Spurs",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "sdb-2602002",
-   "date": "2026-12-14",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "San Antonio Spurs – Los Angeles Clippers",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602003",
-   "date": "2026-12-14",
-   "time": "04:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Sacramento Kings – New Orleans Pelicans",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602004",
-   "date": "2026-12-15",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Orlando Magic – Philadelphia 76ers",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602005",
-   "date": "2026-12-15",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Detroit Pistons – Brooklyn Nets",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602006",
-   "date": "2026-12-15",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Charlotte Hornets – Toronto Raptors",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602015",
-   "date": "2026-12-16",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Cleveland Cavaliers – San Antonio Spurs",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602016",
-   "date": "2026-12-16",
-   "time": "06:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Portland Trail Blazers – Denver Nuggets",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602017",
+   "extId": "sdb-2611816",
    "date": "2026-12-17",
-   "time": "02:00",
+   "time": "18:30",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Boston Celtics – Washington Wizards",
+   "comp": "НБЛ",
+   "title": "BC Shumen – BC Cherno More",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2602018",
-   "date": "2026-12-17",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Charlotte Hornets – Los Angeles Clippers",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602019",
-   "date": "2026-12-17",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Detroit Pistons – Phoenix Suns",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602030",
+   "extId": "sdb-2611819",
    "date": "2026-12-18",
-   "time": "02:00",
+   "time": "19:00",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Indiana Pacers – Portland Trail Blazers",
+   "comp": "НБЛ",
+   "title": "BC Beroe – BC Balkan Botevgrad",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2602031",
-   "date": "2026-12-18",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Philadelphia 76ers – Dallas Mavericks",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602032",
-   "date": "2026-12-18",
-   "time": "04:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Denver Nuggets – Atlanta Hawks",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602033",
+   "extId": "sdb-2611817",
    "date": "2026-12-19",
-   "time": "02:00",
+   "time": "18:00",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Washington Wizards – New York Knicks",
+   "comp": "НБЛ",
+   "title": "BC Minyor 2015 – Polytechnica Dupnitsa",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2602034",
+   "extId": "sdb-2611818",
    "date": "2026-12-19",
-   "time": "02:00",
+   "time": "18:00",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Charlotte Hornets – Oklahoma City Thunder",
+   "comp": "НБЛ",
+   "title": "Yambol – BC CSKA Sofia",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2602035",
-   "date": "2026-12-19",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Miami Heat – Los Angeles Clippers",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602046",
+   "extId": "sdb-2611820",
    "date": "2026-12-20",
-   "time": "02:00",
+   "time": "17:00",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Atlanta Hawks – Orlando Magic",
+   "comp": "НБЛ",
+   "title": "BC Levski Sofia – BC Spartak Pleven",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2602047",
+   "extId": "sdb-2611821",
    "date": "2026-12-20",
-   "time": "03:00",
+   "time": "18:00",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Dallas Mavericks – Chicago Bulls",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602048",
-   "date": "2026-12-20",
-   "time": "04:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Denver Nuggets – Los Angeles Lakers",
+   "comp": "НБЛ",
+   "title": "BC Botev Vratsa – BC Lokomotiv Plovdiv",
    "via": "thesportsdb"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-HClyKq7dJcFWrk_sYsyF",
-   "date": "2026-12-08",
+   "extId": "ten-GraZ1y5PdZ80PMVIXkTt",
+   "date": "2026-12-09",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
-  },
-  {
-   "extId": "ten-FS1gQtnoUDTrpeX-R21H",
-   "date": "2026-12-08",
-   "time": "00:00",
-   "comp": "Тенис",
-   "title": "PARTNER Mercedes – Benz PARTNERS"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-08",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-08"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-08"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-08"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-08"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-08"
-    }
-   ]
-  },
   {
    "date": "2026-12-09",
    "links": [
