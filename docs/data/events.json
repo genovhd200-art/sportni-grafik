@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-10T19:34:48.017Z",
+ "generatedAt": "2026-12-11T16:01:13.415Z",
  "from": "2026-12-10",
  "to": "2027-01-10",
  "timezone": "Europe/Sofia",
- "count": 374,
+ "count": 383,
  "events": [
   {
    "date": "2026-11-11",
@@ -1012,6 +1012,21 @@
   },
   {
    "source": "fill",
+   "extId": "bb-524621",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Cherno More – Balkan",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "source": "fill",
    "extId": "bvf-65-2026-12-11-cska-levski-sofia",
    "date": "2026-12-11",
    "time": "19:30",
@@ -1024,6 +1039,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-11-30"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217500",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "CSKA Sofia – Levski Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-11"
   },
   {
    "source": "fill",
@@ -1121,6 +1151,21 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-537448",
+   "date": "2026-12-12",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA Cup",
+   "title": "Boston Celtics – San Antonio Spurs",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
   },
   {
    "source": "football-data",
@@ -1240,6 +1285,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "bb-524626",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "CSKA Sofia – Levski",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564784",
    "date": "2026-12-12",
@@ -1328,6 +1388,66 @@
    "addedAt": "2026-12-02"
   },
   {
+   "source": "fill",
+   "extId": "bb-524622",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Lok. Plovdiv – Minyor",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524623",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Polytechnica – Botev Academic",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524624",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Spartak Pleven – Botev 2012",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217501",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Beroe – Slaviya Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-11"
+  },
+  {
    "source": "football-data",
    "extId": "fd-559596",
    "date": "2026-12-12",
@@ -1367,6 +1487,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-11-30"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217502",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Montana – Neftohimic Burgas",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-11"
   },
   {
    "source": "football-data",
@@ -5171,5 +5306,6 @@
    "round": "кръг 19",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-11"
 }
