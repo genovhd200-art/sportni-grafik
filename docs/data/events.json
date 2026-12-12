@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11T20:47:47.787Z",
+ "generatedAt": "2026-12-12T15:24:26.460Z",
  "from": "2026-12-11",
  "to": "2027-01-11",
  "timezone": "Europe/Sofia",
- "count": 330,
+ "count": 342,
  "events": [
   {
    "date": "2026-11-11",
@@ -631,6 +631,66 @@
    "addedAt": "2026-12-02"
   },
   {
+   "source": "fill",
+   "extId": "bb-524622",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Lok. Plovdiv – Minyor",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524623",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Polytechnica – Botev Academic",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524624",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Spartak Pleven – Botev 2012",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217501",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Beroe – Slaviya Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-12"
+  },
+  {
    "source": "football-data",
    "extId": "fd-559596",
    "date": "2026-12-12",
@@ -670,6 +730,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-11-30"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217502",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Montana – Neftohimic Burgas",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-12"
   },
   {
    "source": "football-data",
@@ -862,6 +937,66 @@
    "addedAt": "2026-12-01"
   },
   {
+   "source": "fill",
+   "extId": "bb-519862",
+   "date": "2026-12-13",
+   "time": "03:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Miami Heat – New York Knicks",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519863",
+   "date": "2026-12-13",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Phoenix Suns – Minnesota Timberwolves",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519864",
+   "date": "2026-12-13",
+   "time": "04:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Utah Jazz – Denver Nuggets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519865",
+   "date": "2026-12-13",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Portland Trail Blazers – Atlanta Hawks",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558498",
    "date": "2026-12-13",
@@ -979,6 +1114,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-11-30"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217503",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pernik – Lokomotiv Avia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-12"
   },
   {
    "source": "football-data",
@@ -1137,6 +1287,36 @@
    "venue": "",
    "round": "кръг 16",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519866",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – Boston Celtics",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519867",
+   "date": "2026-12-13",
+   "time": "22:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Oklahoma City Thunder – Toronto Raptors",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-12"
   },
   {
    "source": "fill",
@@ -4513,5 +4693,6 @@
    "round": "кръг 19",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-12"
 }

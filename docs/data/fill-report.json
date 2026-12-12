@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-11T16:01:13.415Z",
- "runDate": "2026-12-11",
+ "generatedAt": "2026-12-12T15:24:26.460Z",
+ "runDate": "2026-12-12",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-11",
+  "from": "2026-12-12",
   "to": "2026-12-20"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 85,
+   "count": 81,
    "error": null
   },
   {
@@ -64,7 +64,7 @@
   {
    "name": "thesportsdb · МЛС",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -75,15 +75,15 @@
   },
   {
    "name": "thesportsdb · Купа на африканските нации",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Купа на африканските нации: Купа на африканските нации: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": false,
-   "count": 0,
-   "error": "НБА: НБА: изчерпан лимит (429)"
+   "ok": true,
+   "count": 6,
+   "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
@@ -100,7 +100,7 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 40,
+   "count": 36,
    "error": null
   },
   {
@@ -112,19 +112,19 @@
   {
    "name": "БФВ волейбол",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": null
   },
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 20,
+   "count": 16,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -135,48 +135,12 @@
   }
  ],
  "totals": {
-  "fromSources": 187,
-  "added": 9,
+  "fromSources": 178,
+  "added": 12,
   "tennisNew": 1,
-  "tennisPending": 30
+  "tennisPending": 29
  },
  "added": [
-  {
-   "extId": "bb-524621",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Cherno More – Balkan",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "vb-217500",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "CSKA Sofia – Levski Sofia",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "bb-537448",
-   "date": "2026-12-12",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA Cup",
-   "title": "Boston Celtics – San Antonio Spurs",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-524626",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "CSKA Sofia – Levski",
-   "via": "api-basketball"
-  },
   {
    "extId": "bb-524622",
    "date": "2026-12-12",
@@ -221,43 +185,81 @@
    "comp": "SuperLiga",
    "title": "Montana – Neftohimic Burgas",
    "via": "api-volleyball"
+  },
+  {
+   "extId": "bb-519862",
+   "date": "2026-12-13",
+   "time": "03:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Miami Heat – New York Knicks",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519863",
+   "date": "2026-12-13",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Phoenix Suns – Minnesota Timberwolves",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519864",
+   "date": "2026-12-13",
+   "time": "04:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Utah Jazz – Denver Nuggets",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519865",
+   "date": "2026-12-13",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Portland Trail Blazers – Atlanta Hawks",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "vb-217503",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pernik – Lokomotiv Avia",
+   "via": "api-volleyball"
+  },
+  {
+   "extId": "bb-519866",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – Boston Celtics",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519867",
+   "date": "2026-12-13",
+   "time": "22:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Oklahoma City Thunder – Toronto Raptors",
+   "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-46iWZB22CgPBDTHs2Zck",
-   "date": "2026-12-11",
+   "extId": "ten-ikVZ7YuzYFjdyZ6h_C_P",
+   "date": "2026-12-12",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-11",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-11"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-11"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-11"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-11"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-11"
-    }
-   ]
-  },
   {
    "date": "2026-12-12",
    "links": [
