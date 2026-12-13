@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T19:32:40.461Z",
+ "generatedAt": "2026-12-13T14:08:16.712Z",
  "from": "2026-12-12",
  "to": "2027-01-12",
  "timezone": "Europe/Sofia",
- "count": 316,
+ "count": 320,
  "events": [
   {
    "date": "2026-11-11",
@@ -699,6 +699,21 @@
    "addedAt": "2026-11-30"
   },
   {
+   "source": "fill",
+   "extId": "vb-217503",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pernik – Lokomotiv Avia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-13"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564781",
    "date": "2026-12-13",
@@ -884,6 +899,36 @@
   },
   {
    "source": "fill",
+   "extId": "bb-519868",
+   "date": "2026-12-14",
+   "time": "00:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Indiana Pacers – Detroit Pistons",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-13"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519869",
+   "date": "2026-12-14",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Chicago Bulls – Houston Rockets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-13"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2602002",
    "date": "2026-12-14",
    "time": "02:00",
@@ -911,6 +956,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-08"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524627",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Rilski Sportist – Shumen",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-13"
   },
   {
    "source": "football-data",
@@ -4309,5 +4369,6 @@
    "round": "кръг 16",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-13"
 }
