@@ -13,32 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-KVN3UP2T4WcQYLRdqdaV",
-  "date": "2026-11-29",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-29"
- },
- {
-  "extId": "ten-AYkfC5coc5d8gqMhDXEC",
-  "date": "2026-11-29",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "PARTNER Mercedes – Benz PARTNERS",
-  "p": 2,
-  "note": "dominant FAGE WTA Finals title runs 3m read 1w ago TOURNAMENT NEWS How it happened: andree",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-11-29"
- },
- {
   "extId": "ten-zPxAl-Tv-MU2Uq-DlFWH",
   "date": "2026-11-30",
   "time": "00:00",
@@ -336,5 +310,18 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-13"
+ },
+ {
+  "extId": "ten-3vpu5N-ia3YsUy-M07i_",
+  "date": "2026-12-14",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-14"
  }
 ]
