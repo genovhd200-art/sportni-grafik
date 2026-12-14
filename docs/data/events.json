@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13T19:01:27.563Z",
+ "generatedAt": "2026-12-14T07:21:06.250Z",
  "from": "2026-12-13",
  "to": "2027-01-13",
  "timezone": "Europe/Sofia",
- "count": 293,
+ "count": 298,
  "events": [
   {
    "date": "2026-11-11",
@@ -2487,6 +2487,34 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2626103",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Halkbank Ankara – İstanbul BB",
+   "p": 3,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "М. Казийски, Д. Бърдаров · треньор Р. Стойчев · Г. Сеганов, Кр. Алексов"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2626104",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Gebze Belediyespor – Halkbank Ankara",
+   "p": 3,
+   "venue": "",
+   "round": "кръг 13",
+   "provisional": false,
+   "note": "М. Казийски, Д. Бърдаров · треньор Р. Стойчев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560702",
    "date": "2026-12-26",
@@ -2565,6 +2593,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2554240",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Volley Lube – Verona Volley",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "Ал. Николов, С. Николов"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560707",
    "date": "2026-12-26",
@@ -2591,6 +2633,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2514074",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "sport": "fut",
+   "comp": "Португалска Примейра",
+   "title": "Santa Clara – Estrela Amadora",
+   "p": 3,
+   "venue": "Estádio de São Miguel",
+   "round": "кръг 16",
+   "provisional": false,
+   "note": "Ат. Чернев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560703",
    "date": "2026-12-27",
@@ -2602,6 +2658,20 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2554239",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Powervolley Milano – Volley Milano",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "Г. Татаров"
   },
   {
    "source": "football-data",
@@ -3994,5 +4064,6 @@
    "round": "кръг 16",
    "provisional": false
   }
- ]
+ ],
+ "lastWeeklyCheck": "2026-12-14"
 }

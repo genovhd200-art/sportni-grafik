@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-06T23:29:29.304Z",
- "runDate": "2026-12-07",
+ "generatedAt": "2026-12-14T07:21:06.249Z",
+ "runDate": "2026-12-14",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-14",
-  "to": "2026-12-20"
+  "from": "2026-12-21",
+  "to": "2026-12-27"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 41,
+   "count": 12,
    "error": null
   },
   {
@@ -22,19 +22,19 @@
   {
    "name": "Гръцка Супер лига",
    "ok": true,
-   "count": 4,
+   "count": 0,
    "error": null
   },
   {
    "name": "Нидерландска Ередивизи",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
    "name": "Израелска Премиер лига",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
@@ -52,25 +52,25 @@
   {
    "name": "Унгарска НБ I",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Втора Бундеслига",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
    "name": "Турска Супер лига",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Турска Първа лига",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null
   },
   {
@@ -81,9 +81,9 @@
   },
   {
    "name": "Сръбска Супер лига",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Сръбска Супер лига: Сръбска Супер лига: изчерпан лимит (429)"
   },
   {
    "name": "Руска Премиер лига",
@@ -100,14 +100,14 @@
   {
    "name": "Саудитска Про лига",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Хонконгска Премиер лига",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "Хонконгска Премиер лига: Хонконгска Премиер лига: изчерпан лимит (429)"
   },
   {
    "name": "Грузинска Еровнули лига",
@@ -129,9 +129,9 @@
   },
   {
    "name": "Италианска СуперЛега",
-   "ok": false,
-   "count": 0,
-   "error": "Италианска СуперЛега: Италианска СуперЛега: изчерпан лимит (429)"
+   "ok": true,
+   "count": 2,
+   "error": null
   },
   {
    "name": "Турска Ефелер лига",
@@ -141,9 +141,9 @@
   },
   {
    "name": "Полска ПлюсЛига",
-   "ok": true,
-   "count": 2,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "Полска ПлюсЛига: Полска ПлюсЛига: изчерпан лимит (429)"
   },
   {
    "name": "Руска Суперлига (волейбол)",
@@ -159,201 +159,57 @@
   }
  ],
  "totals": {
-  "fromSources": 62,
-  "inTable": 41,
-  "added": 21,
+  "fromSources": 17,
+  "inTable": 12,
+  "added": 5,
   "moved": 0,
   "dropped": 0,
   "manualUntouched": 0
  },
  "added": [
   {
-   "extId": "sdb-2540014",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Гръцка Супер лига",
-   "title": "Kifisia – OFI",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2540019",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "sport": "fut",
-   "comp": "Гръцка Супер лига",
-   "title": "Asteras Tripolis – PAOK",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2540023",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Гръцка Супер лига",
-   "title": "Kifisia – Atromitos",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2540020",
-   "date": "2026-12-20",
-   "time": "19:30",
-   "sport": "fut",
-   "comp": "Гръцка Супер лига",
-   "title": "Aris – AEK Athens",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2489213",
-   "date": "2026-12-19",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Нидерландска Ередивизи",
-   "title": "Utrecht – Heerenveen",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2489211",
-   "date": "2026-12-20",
-   "time": "21:00",
-   "sport": "fut",
-   "comp": "Нидерландска Ередивизи",
-   "title": "PSV Eindhoven – PEC Zwolle",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2493646",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Hapoel Be'er Sheva – Hapoel Ramat Gan",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2493650",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Hapoel Tel-Aviv – Hapoel Haifa",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2498424",
-   "date": "2026-12-19",
-   "time": "17:00",
-   "sport": "fut",
-   "comp": "Унгарска НБ I",
-   "title": "Debrecen – Paks",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2511878",
-   "date": "2026-12-19",
-   "time": "14:00",
-   "sport": "fut",
-   "comp": "Втора Бундеслига",
-   "title": "St Pauli – Hertha",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2511877",
-   "date": "2026-12-20",
-   "time": "14:30",
-   "sport": "fut",
-   "comp": "Втора Бундеслига",
-   "title": "Darmstadt – Greuther Fürth",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2527866",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Турска Супер лига",
-   "title": "Amed – Göztepe",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2528994",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Турска Първа лига",
-   "title": "İstanbulspor – Sivasspor",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2528997",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Турска Първа лига",
-   "title": "Mardin 1969 – Pendikspor",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2514068",
-   "date": "2026-12-20",
+   "extId": "sdb-2514074",
+   "date": "2026-12-27",
    "time": "18:00",
    "sport": "fut",
    "comp": "Португалска Примейра",
-   "title": "Estrela Amadora – Marítimo",
+   "title": "Santa Clara – Estrela Amadora",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2573440",
-   "date": "2026-12-18",
+   "extId": "sdb-2554240",
+   "date": "2026-12-26",
    "time": "19:30",
-   "sport": "fut",
-   "comp": "Саудитска Про лига",
-   "title": "Al-Taawoun – Al-Faisaly",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Volley Lube – Verona Volley",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2553789",
-   "date": "2026-12-19",
-   "time": "09:00",
-   "sport": "fut",
-   "comp": "Хонконгска Премиер лига",
-   "title": "Eastern SC – Lee Man",
+   "extId": "sdb-2554239",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Powervolley Milano – Volley Milano",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626094",
-   "date": "2026-12-19",
-   "time": "15:00",
+   "extId": "sdb-2626103",
+   "date": "2026-12-22",
+   "time": "18:00",
    "sport": "vol",
    "comp": "Турска Ефелер лига",
-   "title": "Alanya Belediyespor – Halkbank Ankara",
+   "title": "Halkbank Ankara – İstanbul BB",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626096",
-   "date": "2026-12-19",
-   "time": "15:30",
+   "extId": "sdb-2626104",
+   "date": "2026-12-26",
+   "time": "12:00",
    "sport": "vol",
    "comp": "Турска Ефелер лига",
-   "title": "İstanbul BB – Spor Toto",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2553994",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "sport": "vol",
-   "comp": "Полска ПлюсЛига",
-   "title": "Cuprum Stilon Gorzów – Ślepsk Suwałki",
-   "source": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2553991",
-   "date": "2026-12-19",
-   "time": "16:00",
-   "sport": "vol",
-   "comp": "Полска ПлюсЛига",
-   "title": "Bogdanka LUK Lublin – Projekt Warsaw",
+   "title": "Gebze Belediyespor – Halkbank Ankara",
    "source": "thesportsdb"
   }
  ],
