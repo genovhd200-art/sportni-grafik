@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-14T20:45:24.361Z",
+ "generatedAt": "2026-12-15T20:15:16.396Z",
  "from": "2026-12-14",
  "to": "2027-01-14",
  "timezone": "Europe/Sofia",
- "count": 310,
+ "count": 313,
  "events": [
   {
    "date": "2026-11-11",
@@ -773,6 +773,36 @@
   },
   {
    "source": "fill",
+   "extId": "vb-217506",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pirin Razlog – Neftohimic Burgas",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217507",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Slaviya Sofia – Pernik",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "source": "fill",
    "extId": "el-E2026_167",
    "date": "2026-12-16",
    "time": "19:00",
@@ -800,6 +830,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217508",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Deya Volley – CSKA Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-15"
   },
   {
    "source": "fill",
@@ -4271,5 +4316,6 @@
    "round": "кръг 16",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-15"
 }
