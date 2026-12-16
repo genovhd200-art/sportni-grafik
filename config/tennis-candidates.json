@@ -13,45 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-LH9gz1EuYbuvUvQj1Inb",
-  "date": "2026-12-01",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Росица Денчева — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-01"
- },
- {
-  "extId": "ten-RKzoEjCgRBg1n3kK-kI0",
-  "date": "2026-12-01",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-01"
- },
- {
-  "extId": "ten-cAAyqG4clKjvKlmo0YPu",
-  "date": "2026-12-01",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "PARTNER Mercedes – Benz PARTNERS",
-  "p": 2,
-  "note": "ked days in the desert 7m read 1w ago TOURNAMENT NEWS 'I wouldn’t be surprised if one day ",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-01"
- },
- {
   "extId": "ten-erW-_R-U_Y0i7GSKRvLf",
   "date": "2026-12-02",
   "time": "00:00",
@@ -310,5 +271,18 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-15"
+ },
+ {
+  "extId": "ten-x8vbhrsYFuBoKwWR1VaX",
+  "date": "2026-12-16",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-16"
  }
 ]

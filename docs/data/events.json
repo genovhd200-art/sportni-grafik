@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T00:17:22.840Z",
+ "generatedAt": "2026-12-16T12:21:17.533Z",
  "from": "2026-12-16",
  "to": "2027-01-16",
  "timezone": "Europe/Sofia",
- "count": 330,
+ "count": 337,
  "events": [
   {
    "date": "2026-11-11",
@@ -169,6 +169,36 @@
    "addedAt": "2026-12-07"
   },
   {
+   "source": "fill",
+   "extId": "vb-217506",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Pirin Razlog – Neftohimic Burgas",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217507",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Slaviya Sofia – Pernik",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-16"
+  },
+  {
    "source": "api-volleyball",
    "extId": "vb-211655",
    "date": "2026-12-16",
@@ -210,6 +240,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217508",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Deya Volley – CSKA Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-16"
   },
   {
    "source": "fill",
@@ -353,6 +398,21 @@
   },
   {
    "source": "fill",
+   "extId": "sdb-2625269",
+   "date": "2026-12-16",
+   "time": "21:30",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Crystal Palace – Sunderland",
+   "p": 1,
+   "venue": "Selhurst Park",
+   "round": "кръг 125",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2646269",
    "date": "2026-12-16",
    "time": "22:00",
@@ -425,6 +485,36 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2625267",
+   "date": "2026-12-16",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Liverpool – Bournemouth",
+   "p": 1,
+   "venue": "Anfield",
+   "round": "кръг 125",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2605681",
+   "date": "2026-12-16",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на Италия",
+   "title": "Napoli – Fiorentina",
+   "p": 1,
+   "venue": "Stadio Diego Armando Maradona",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-16"
   },
   {
    "source": "api-basketball",
@@ -1077,6 +1167,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2625490",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Fleetwood Town – Everton",
+   "p": 1,
+   "venue": "Highbury Stadium",
+   "round": "кръг 125",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-16"
   },
   {
    "source": "fill",
@@ -4481,5 +4586,6 @@
    "round": "кръг 20",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-16"
 }

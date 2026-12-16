@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-15T20:15:16.395Z",
- "runDate": "2026-12-15",
+ "generatedAt": "2026-12-16T12:21:17.533Z",
+ "runDate": "2026-12-16",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-15",
+  "from": "2026-12-16",
   "to": "2026-12-27"
  },
  "sources": [
@@ -16,7 +16,7 @@
   {
    "name": "thesportsdb · Купа на лигата",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -40,44 +40,44 @@
   {
    "name": "thesportsdb · Купа на краля",
    "ok": true,
-   "count": 16,
+   "count": 11,
    "error": null
   },
   {
    "name": "thesportsdb · Купа на Италия",
    "ok": true,
-   "count": 2,
-   "error": null
-  },
-  {
-   "name": "thesportsdb · Лига 1",
-   "ok": true,
-   "count": 0,
-   "error": null
-  },
-  {
-   "name": "thesportsdb · Купа на Германия",
-   "ok": true,
-   "count": 0,
-   "error": null
-  },
-  {
-   "name": "thesportsdb · Първа лига",
-   "ok": true,
-   "count": 0,
-   "error": null
-  },
-  {
-   "name": "thesportsdb · МЛС",
-   "ok": true,
    "count": 1,
    "error": null
   },
   {
-   "name": "thesportsdb · Лига на нациите",
-   "ok": true,
+   "name": "thesportsdb · Лига 1",
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Лига 1: Лига 1: изчерпан лимит (429)"
+  },
+  {
+   "name": "thesportsdb · Купа на Германия",
+   "ok": false,
+   "count": 0,
+   "error": "Купа на Германия: Купа на Германия: изчерпан лимит (429)"
+  },
+  {
+   "name": "thesportsdb · Първа лига",
+   "ok": false,
+   "count": 0,
+   "error": "Първа лига: Първа лига: изчерпан лимит (429)"
+  },
+  {
+   "name": "thesportsdb · МЛС",
+   "ok": false,
+   "count": 0,
+   "error": "МЛС: МЛС: изчерпан лимит (429)"
+  },
+  {
+   "name": "thesportsdb · Лига на нациите",
+   "ok": false,
+   "count": 0,
+   "error": "Лига на нациите: Лига на нациите: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Купа на африканските нации",
@@ -88,25 +88,25 @@
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 35,
+   "count": 2,
    "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
-   "ok": true,
-   "count": 1,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "НБЛ: НБЛ: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Формула 2",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Формула 2: Формула 2: изчерпан лимит (429)"
   },
   {
    "name": "euroleague",
    "ok": true,
-   "count": 62,
+   "count": 49,
    "error": null
   },
   {
@@ -118,19 +118,19 @@
   {
    "name": "БФВ волейбол",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 13,
+   "count": 16,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -141,10 +141,10 @@
   }
  ],
  "totals": {
-  "fromSources": 185,
-  "added": 3,
+  "fromSources": 137,
+  "added": 7,
   "tennisNew": 1,
-  "tennisPending": 26
+  "tennisPending": 25
  },
  "added": [
   {
@@ -173,43 +173,54 @@
    "comp": "SuperLiga",
    "title": "Deya Volley – CSKA Sofia",
    "via": "api-volleyball"
+  },
+  {
+   "extId": "sdb-2625269",
+   "date": "2026-12-16",
+   "time": "21:30",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Crystal Palace – Sunderland",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2625267",
+   "date": "2026-12-16",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Liverpool – Bournemouth",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2605681",
+   "date": "2026-12-16",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на Италия",
+   "title": "Napoli – Fiorentina",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2625490",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на лигата",
+   "title": "Fleetwood Town – Everton",
+   "via": "thesportsdb"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-Y9kPVyc38wdWz2LKJ2-H",
-   "date": "2026-12-15",
+   "extId": "ten-x8vbhrsYFuBoKwWR1VaX",
+   "date": "2026-12-16",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-15",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-15"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-15"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-15"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-15"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-15"
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "links": [
