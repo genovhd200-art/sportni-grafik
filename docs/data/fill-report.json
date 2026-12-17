@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T12:21:17.533Z",
- "runDate": "2026-12-16",
+ "generatedAt": "2026-12-17T06:51:36.877Z",
+ "runDate": "2026-12-17",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-16",
+  "from": "2026-12-17",
   "to": "2026-12-27"
  },
  "sources": [
@@ -16,7 +16,7 @@
   {
    "name": "thesportsdb · Купа на лигата",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": null
   },
   {
@@ -40,13 +40,13 @@
   {
    "name": "thesportsdb · Купа на краля",
    "ok": true,
-   "count": 11,
+   "count": 4,
    "error": null
   },
   {
    "name": "thesportsdb · Купа на Италия",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -81,14 +81,14 @@
   },
   {
    "name": "thesportsdb · Купа на африканските нации",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Купа на африканските нации: Купа на африканските нации: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 2,
+   "count": 18,
    "error": null
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 49,
+   "count": 36,
    "error": null
   },
   {
@@ -118,19 +118,19 @@
   {
    "name": "БФВ волейбол",
    "ok": true,
-   "count": 9,
+   "count": 5,
    "error": null
   },
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "error": null
   },
   {
    "name": "api-volleyball",
    "ok": true,
-   "count": 4,
+   "count": 0,
    "error": null
   },
   {
@@ -141,111 +141,32 @@
   }
  ],
  "totals": {
-  "fromSources": 137,
-  "added": 7,
+  "fromSources": 134,
+  "added": 1,
   "tennisNew": 1,
-  "tennisPending": 25
+  "tennisPending": 23
  },
  "added": [
   {
-   "extId": "vb-217506",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "Pirin Razlog – Neftohimic Burgas",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "vb-217507",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "Slaviya Sofia – Pernik",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "vb-217508",
-   "date": "2026-12-16",
+   "extId": "bb-524632",
+   "date": "2026-12-18",
    "time": "19:00",
-   "sport": "vol",
-   "comp": "SuperLiga",
-   "title": "Deya Volley – CSKA Sofia",
-   "via": "api-volleyball"
-  },
-  {
-   "extId": "sdb-2625269",
-   "date": "2026-12-16",
-   "time": "21:30",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Crystal Palace – Sunderland",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2625267",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Liverpool – Bournemouth",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2605681",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на Италия",
-   "title": "Napoli – Fiorentina",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2625490",
-   "date": "2026-12-17",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на лигата",
-   "title": "Fleetwood Town – Everton",
-   "via": "thesportsdb"
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Beroe – Balkan",
+   "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-x8vbhrsYFuBoKwWR1VaX",
-   "date": "2026-12-16",
+   "extId": "ten-Jh6_Risl9-YoqfU3Zt83",
+   "date": "2026-12-17",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-16",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-16"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-16"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-16"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-16"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-16"
-    }
-   ]
-  },
   {
    "date": "2026-12-17",
    "links": [

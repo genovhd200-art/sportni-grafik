@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T15:20:47.063Z",
+ "generatedAt": "2026-12-17T06:51:36.878Z",
  "from": "2026-12-16",
  "to": "2027-01-16",
  "timezone": "Europe/Sofia",
- "count": 328,
+ "count": 329,
  "events": [
   {
    "date": "2026-11-11",
@@ -1182,6 +1182,21 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-09"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524632",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Beroe – Balkan",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-17"
   },
   {
    "source": "football-data",
@@ -4461,5 +4476,6 @@
    "round": "кръг 20",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-17"
 }
