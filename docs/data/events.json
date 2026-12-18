@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T10:56:54.315Z",
+ "generatedAt": "2026-12-18T06:12:34.576Z",
  "from": "2026-12-17",
  "to": "2027-01-17",
  "timezone": "Europe/Sofia",
- "count": 312,
+ "count": 324,
  "events": [
   {
    "date": "2026-11-11",
@@ -795,6 +795,21 @@
    "addedAt": "2026-12-09"
   },
   {
+   "source": "fill",
+   "extId": "bb-524632",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Beroe – Balkan",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558482",
    "date": "2026-12-18",
@@ -969,6 +984,126 @@
    "addedAt": "2026-12-08"
   },
   {
+   "source": "fill",
+   "extId": "bb-519907",
+   "date": "2026-12-19",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Toronto Raptors – Golden State Warriors",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519904",
+   "date": "2026-12-19",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Boston Celtics – Utah Jazz",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519905",
+   "date": "2026-12-19",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – Orlando Magic",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519906",
+   "date": "2026-12-19",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Detroit Pistons – Cleveland Cavaliers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519908",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Memphis Grizzlies – Houston Rockets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519909",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Milwaukee Bucks – Phoenix Suns",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519911",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "New Orleans Pelicans – Sacramento Kings",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519912",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "San Antonio Spurs – Chicago Bulls",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560695",
    "date": "2026-12-19",
@@ -1099,6 +1234,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "bb-524629",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev Academic – Rilski Sportist",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564791",
    "date": "2026-12-19",
@@ -1142,6 +1292,21 @@
    "addedAt": "2026-12-09"
   },
   {
+   "source": "fill",
+   "extId": "bb-524630",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Minyor – Polytechnica",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-18"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558479",
    "date": "2026-12-19",
@@ -1168,6 +1333,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217509",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "CSKA Sofia – Lokomotiv Avia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-18"
   },
   {
    "source": "football-data",
@@ -4215,5 +4395,6 @@
    "round": "кръг 16",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-18"
 }
