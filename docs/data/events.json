@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-18T10:31:03.186Z",
+ "generatedAt": "2026-12-19T06:02:25.877Z",
  "from": "2026-12-18",
  "to": "2027-01-18",
  "timezone": "Europe/Sofia",
- "count": 276,
+ "count": 285,
  "events": [
   {
    "date": "2026-11-11",
@@ -586,6 +586,21 @@
    "addedAt": "2026-12-09"
   },
   {
+   "source": "fill",
+   "extId": "bb-524630",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Minyor – Polytechnica",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558479",
    "date": "2026-12-19",
@@ -612,6 +627,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-12-07"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217509",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "CSKA Sofia – Lokomotiv Avia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-19"
   },
   {
    "source": "football-data",
@@ -677,6 +707,21 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519913",
+   "date": "2026-12-20",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Charlotte Hornets – Portland Trail Blazers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
   },
   {
    "source": "fill",
@@ -843,6 +888,21 @@
    "addedAt": "2026-12-09"
   },
   {
+   "source": "fill",
+   "extId": "bb-524633",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Levski – Spartak Pleven",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564794",
    "date": "2026-12-20",
@@ -884,6 +944,36 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-09"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524634",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev 2012 – Lok. Plovdiv",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217510",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Dunav – Slaviya Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-19"
   },
   {
    "source": "football-data",
@@ -1003,6 +1093,51 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519917",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – Washington Wizards",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519918",
+   "date": "2026-12-20",
+   "time": "22:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Toronto Raptors – Houston Rockets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519919",
+   "date": "2026-12-20",
+   "time": "23:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Memphis Grizzlies – Phoenix Suns",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-19"
   },
   {
    "source": "fill",
@@ -3685,5 +3820,6 @@
    "round": "кръг 21",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-19"
 }
