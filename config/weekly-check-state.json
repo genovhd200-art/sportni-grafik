@@ -1,16 +1,16 @@
 {
- "lastRun": "2026-12-14",
- "lastRunAt": "09:21",
+ "lastRun": "2026-12-20",
+ "lastRunAt": "22:51",
  "lastWindow": {
   "from": "2026-12-21",
   "to": "2026-12-27"
  },
  "lastTotals": {
-  "fromSources": 17,
-  "inTable": 12,
-  "added": 5,
+  "fromSources": 20,
+  "inTable": 50,
+  "added": 8,
   "moved": 0,
-  "dropped": 0,
+  "dropped": 7,
   "manualUntouched": 0
  }
 }

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T07:21:06.249Z",
- "runDate": "2026-12-14",
+ "generatedAt": "2026-12-20T20:51:01.629Z",
+ "runDate": "2026-12-20",
  "timezone": "Europe/Sofia",
  "window": {
   "from": "2026-12-21",
@@ -22,7 +22,7 @@
   {
    "name": "Гръцка Супер лига",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Турска Първа лига",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "Турска Ефелер лига",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -159,18 +159,36 @@
   }
  ],
  "totals": {
-  "fromSources": 17,
-  "inTable": 12,
-  "added": 5,
+  "fromSources": 20,
+  "inTable": 50,
+  "added": 8,
   "moved": 0,
-  "dropped": 0,
+  "dropped": 7,
   "manualUntouched": 0
  },
  "added": [
   {
+   "extId": "sdb-2540003",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "Olympiacos – AEK Athens",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2528997",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "sport": "fut",
+   "comp": "Турска Първа лига",
+   "title": "Mardin 1969 – Pendikspor",
+   "source": "thesportsdb"
+  },
+  {
    "extId": "sdb-2514074",
    "date": "2026-12-27",
-   "time": "18:00",
+   "time": "17:30",
    "sport": "fut",
    "comp": "Португалска Примейра",
    "title": "Santa Clara – Estrela Amadora",
@@ -211,9 +229,82 @@
    "comp": "Турска Ефелер лига",
    "title": "Gebze Belediyespor – Halkbank Ankara",
    "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2626107",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "İstanbul BB – Onikişubat Belediyespor",
+   "source": "thesportsdb"
   }
  ],
  "moved": [],
- "dropped": [],
+ "dropped": [
+  {
+   "extId": "bb-519920",
+   "title": "Cleveland Cavaliers – Utah Jazz",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "01:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519921",
+   "title": "Miami Heat – Sacramento Kings",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "01:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519922",
+   "title": "Atlanta Hawks – Oklahoma City Thunder",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "02:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519923",
+   "title": "New Orleans Pelicans – San Antonio Spurs",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "02:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519924",
+   "title": "Boston Celtics – Detroit Pistons",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "03:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519925",
+   "title": "Milwaukee Bucks – Golden State Warriors",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "03:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519926",
+   "title": "Los Angeles Clippers – Indiana Pacers",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-21",
+   "time": "05:00",
+   "source": "api-basketball"
+  }
+ ],
  "droppedHandling": "маркирани с dropped:true"
 }

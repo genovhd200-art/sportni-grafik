@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T10:05:31.228Z",
+ "generatedAt": "2026-12-20T20:51:01.629Z",
  "from": "2026-12-20",
  "to": "2027-01-20",
  "timezone": "Europe/Sofia",
- "count": 256,
+ "count": 264,
  "events": [
   {
    "date": "2026-11-11",
@@ -443,7 +443,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -456,7 +458,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -469,7 +473,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -482,7 +488,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -495,7 +503,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -508,7 +518,9 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
   },
   {
    "source": "api-basketball",
@@ -521,7 +533,23 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false
+   "provisional": false,
+   "dropped": true,
+   "droppedAt": "2026-12-20"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2528997",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "sport": "fut",
+   "comp": "Турска Първа лига",
+   "title": "Mardin 1969 – Pendikspor",
+   "p": 3,
+   "venue": "Mardin 21 Kasım Stadyumu",
+   "round": "кръг 19",
+   "provisional": false,
+   "note": "Здр. Димитров · треньор Ив. Петев"
   },
   {
    "source": "fill",
@@ -623,6 +651,20 @@
    "provisional": true,
    "via": "thesportsdb",
    "addedAt": "2026-12-14"
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2626103",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Halkbank Ankara – İstanbul BB",
+   "p": 3,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "М. Казийски, Д. Бърдаров · треньор Р. Стойчев · Г. Сеганов, Кр. Алексов"
   },
   {
    "source": "fill",
@@ -790,6 +832,20 @@
    "addedAt": "2026-12-14"
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2540003",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Гръцка Супер лига",
+   "title": "Olympiacos – AEK Athens",
+   "p": 3,
+   "venue": "Karaiskakis Stadium",
+   "round": "кръг 13",
+   "provisional": false,
+   "note": "М. Георгиев"
+  },
+  {
    "source": "fill",
    "extId": "el-E2026_186",
    "date": "2026-12-23",
@@ -955,6 +1011,20 @@
    "addedAt": "2026-12-14"
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2626104",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "Gebze Belediyespor – Halkbank Ankara",
+   "p": 3,
+   "venue": "",
+   "round": "кръг 13",
+   "provisional": false,
+   "note": "М. Казийски, Д. Бърдаров · треньор Р. Стойчев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560702",
    "date": "2026-12-26",
@@ -966,6 +1036,20 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2626107",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "sport": "vol",
+   "comp": "Турска Ефелер лига",
+   "title": "İstanbul BB – Onikişubat Belediyespor",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 13",
+   "provisional": false,
+   "note": "Г. Сеганов, Кр. Алексов"
   },
   {
    "source": "football-data",
@@ -1031,6 +1115,20 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2554240",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Volley Lube – Verona Volley",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "Ал. Николов, С. Николов"
   },
   {
    "source": "fill",
@@ -1119,6 +1217,20 @@
    "provisional": false
   },
   {
+   "source": "thesportsdb",
+   "extId": "sdb-2514074",
+   "date": "2026-12-27",
+   "time": "17:30",
+   "sport": "fut",
+   "comp": "Португалска Примейра",
+   "title": "Santa Clara – Estrela Amadora",
+   "p": 3,
+   "venue": "Estádio de São Miguel",
+   "round": "кръг 16",
+   "provisional": false,
+   "note": "Ат. Чернев"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560703",
    "date": "2026-12-27",
@@ -1130,6 +1242,20 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "thesportsdb",
+   "extId": "sdb-2554239",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Италианска СуперЛега",
+   "title": "Powervolley Milano – Volley Milano",
+   "p": 2,
+   "venue": "",
+   "round": "кръг 12",
+   "provisional": false,
+   "note": "Г. Татаров"
   },
   {
    "source": "football-data",
@@ -3393,5 +3519,6 @@
    "round": "кръг 7",
    "provisional": false
   }
- ]
+ ],
+ "lastWeeklyCheck": "2026-12-20"
 }
