@@ -13,32 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-Y8BC8FfO1awKGSf8RQP4",
-  "date": "2026-12-05",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-05"
- },
- {
-  "extId": "ten-J2KOzp92wuXhrrdO5DS3",
-  "date": "2026-12-05",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "PARTNER Mercedes – Benz PARTNERS",
-  "p": 2,
-  "note": "ked days in the desert 7m read 2w ago TOURNAMENT NEWS 'I wouldn’t be surprised if one day ",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-05"
- },
- {
   "extId": "ten-O1pXYn6P_I0xs8kwrDmP",
   "date": "2026-12-06",
   "time": "00:00",
@@ -245,5 +219,31 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-18"
+ },
+ {
+  "extId": "ten-OV4I4-_6WH2VLBHKhvnM",
+  "date": "2026-12-20",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-20"
+ },
+ {
+  "extId": "ten-SGYlxjYTXcZ0y0lOnojS",
+  "date": "2026-12-20",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "PARTNER Mercedes – Benz PARTNERS",
+  "p": 2,
+  "note": "d ago TOURNAMENT NEWS Svitolina, Jovic, Eala to begin 2027 seasons in Auckland 1m read 1w ",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-20"
  }
 ]

@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-19T10:00:44.107Z",
+ "generatedAt": "2026-12-20T05:54:04.286Z",
  "from": "2026-12-19",
  "to": "2027-01-19",
  "timezone": "Europe/Sofia",
- "count": 278,
+ "count": 287,
  "events": [
   {
    "date": "2026-11-11",
@@ -693,6 +693,21 @@
    "addedAt": "2026-12-09"
   },
   {
+   "source": "fill",
+   "extId": "bb-524633",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Levski – Spartak Pleven",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564794",
    "date": "2026-12-20",
@@ -734,6 +749,36 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-09"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524634",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Botev 2012 – Lok. Plovdiv",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217510",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Dunav – Slaviya Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-20"
   },
   {
    "source": "football-data",
@@ -895,6 +940,36 @@
   },
   {
    "source": "fill",
+   "extId": "bb-519920",
+   "date": "2026-12-21",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Cleveland Cavaliers – Utah Jazz",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519921",
+   "date": "2026-12-21",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Miami Heat – Sacramento Kings",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2602054",
    "date": "2026-12-21",
    "time": "02:00",
@@ -940,6 +1015,36 @@
   },
   {
    "source": "fill",
+   "extId": "bb-519925",
+   "date": "2026-12-21",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Milwaukee Bucks – Golden State Warriors",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519926",
+   "date": "2026-12-21",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Clippers – Indiana Pacers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
    "extId": "bvf-65-2026-12-21-beroe2016-pirin",
    "date": "2026-12-21",
    "time": "18:30",
@@ -955,6 +1060,21 @@
   },
   {
    "source": "fill",
+   "extId": "vb-217512",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Beroe – Pirin Razlog",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "source": "fill",
    "extId": "bvf-65-2026-12-21-neftohimik2010-levski-sofia",
    "date": "2026-12-21",
    "time": "19:15",
@@ -967,6 +1087,21 @@
    "provisional": false,
    "via": "bvf",
    "addedAt": "2026-12-14"
+  },
+  {
+   "source": "fill",
+   "extId": "vb-217513",
+   "date": "2026-12-21",
+   "time": "19:15",
+   "sport": "vol",
+   "comp": "SuperLiga",
+   "title": "Neftohimic Burgas – Levski Sofia",
+   "p": 2,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-volleyball",
+   "addedAt": "2026-12-20"
   },
   {
    "source": "football-data",
@@ -3691,5 +3826,6 @@
    "round": "кръг 7",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-20"
 }
