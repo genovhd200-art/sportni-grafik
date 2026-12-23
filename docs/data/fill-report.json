@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T07:25:56.705Z",
- "runDate": "2026-12-22",
+ "generatedAt": "2026-12-23T06:52:57.152Z",
+ "runDate": "2026-12-23",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-22",
+  "from": "2026-12-23",
   "to": "2027-01-03"
  },
  "sources": [
@@ -87,9 +87,9 @@
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": false,
-   "count": 0,
-   "error": "НБА: НБА: изчерпан лимит (429)"
+   "ok": true,
+   "count": 15,
+   "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
@@ -106,7 +106,7 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 52,
+   "count": 39,
    "error": null
   },
   {
@@ -124,7 +124,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 13,
+   "count": 18,
    "error": null
   },
   {
@@ -141,47 +141,122 @@
   }
  ],
  "totals": {
-  "fromSources": 93,
-  "added": 0,
+  "fromSources": 107,
+  "added": 11,
   "tennisNew": 1,
-  "tennisPending": 20
+  "tennisPending": 19
  },
- "added": [],
+ "added": [
+  {
+   "extId": "bb-519943",
+   "date": "2026-12-24",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Boston Celtics – Portland Trail Blazers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519944",
+   "date": "2026-12-24",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – San Antonio Spurs",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519946",
+   "date": "2026-12-24",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "New York Knicks – Utah Jazz",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519947",
+   "date": "2026-12-24",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Philadelphia 76ers – Houston Rockets",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519948",
+   "date": "2026-12-24",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "New Orleans Pelicans – Oklahoma City Thunder",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519949",
+   "date": "2026-12-24",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Memphis Grizzlies – Toronto Raptors",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519950",
+   "date": "2026-12-24",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Milwaukee Bucks – Minnesota Timberwolves",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519951",
+   "date": "2026-12-24",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Phoenix Suns – Indiana Pacers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519952",
+   "date": "2026-12-24",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Lakers – Denver Nuggets",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519953",
+   "date": "2026-12-24",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Sacramento Kings – Dallas Mavericks",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519954",
+   "date": "2026-12-24",
+   "time": "05:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Clippers – Golden State Warriors",
+   "via": "api-basketball"
+  }
+ ],
  "tennisNew": [
   {
-   "extId": "ten-m0I4DgvcDyToFQtnTis5",
-   "date": "2026-12-22",
+   "extId": "ten-XYecw7-YPJdKA70COgt0",
+   "date": "2026-12-23",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-22",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-22"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-22"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-22"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-22"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-22"
-    }
-   ]
-  },
   {
    "date": "2026-12-23",
    "links": [
