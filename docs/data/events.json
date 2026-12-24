@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T11:25:47.694Z",
+ "generatedAt": "2026-12-24T07:01:39.511Z",
  "from": "2026-12-23",
  "to": "2027-01-23",
  "timezone": "Europe/Sofia",
- "count": 270,
+ "count": 273,
  "events": [
   {
    "date": "2026-11-11",
@@ -1016,6 +1016,51 @@
    "venue": "",
    "round": "кръг 19",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2602141",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Detroit Pistons – Orlando Magic",
+   "p": 2,
+   "venue": "Little Caesars Arena",
+   "round": "",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-24"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2602142",
+   "date": "2027-01-02",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Toronto Raptors – Los Angeles Clippers",
+   "p": 2,
+   "venue": "Scotiabank Arena",
+   "round": "",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-24"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2602143",
+   "date": "2027-01-02",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Milwaukee Bucks – Philadelphia 76ers",
+   "p": 2,
+   "venue": "Fiserv Forum",
+   "round": "",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-24"
   },
   {
    "source": "football-data",
@@ -3571,5 +3616,6 @@
    "round": "кръг 21",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-24"
 }

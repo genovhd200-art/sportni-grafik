@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T06:52:57.152Z",
- "runDate": "2026-12-23",
+ "generatedAt": "2026-12-24T07:01:39.511Z",
+ "runDate": "2026-12-24",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-23",
+  "from": "2026-12-24",
   "to": "2027-01-03"
  },
  "sources": [
@@ -51,9 +51,9 @@
   },
   {
    "name": "thesportsdb · Бундеслига",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Бундеслига: Бундеслига: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · Купа на Германия",
@@ -69,9 +69,9 @@
   },
   {
    "name": "thesportsdb · МЛС",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "МЛС: МЛС: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · Лига на нациите",
@@ -88,14 +88,14 @@
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 15,
+   "count": 6,
    "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
-   "ok": false,
-   "count": 0,
-   "error": "НБЛ: НБЛ: изчерпан лимит (429)"
+   "ok": true,
+   "count": 5,
+   "error": null
   },
   {
    "name": "thesportsdb · Формула 2",
@@ -106,7 +106,7 @@
   {
    "name": "euroleague",
    "ok": true,
-   "count": 39,
+   "count": 26,
    "error": null
   },
   {
@@ -124,7 +124,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null
   },
   {
@@ -141,147 +141,50 @@
   }
  ],
  "totals": {
-  "fromSources": 107,
-  "added": 11,
+  "fromSources": 97,
+  "added": 3,
   "tennisNew": 1,
-  "tennisPending": 19
+  "tennisPending": 18
  },
  "added": [
   {
-   "extId": "bb-519943",
-   "date": "2026-12-24",
+   "extId": "sdb-2602141",
+   "date": "2027-01-02",
    "time": "02:30",
    "sport": "bas",
-   "comp": "NBA",
-   "title": "Boston Celtics – Portland Trail Blazers",
-   "via": "api-basketball"
+   "comp": "НБА",
+   "title": "Detroit Pistons – Orlando Magic",
+   "via": "thesportsdb"
   },
   {
-   "extId": "bb-519944",
-   "date": "2026-12-24",
+   "extId": "sdb-2602142",
+   "date": "2027-01-02",
    "time": "02:30",
    "sport": "bas",
-   "comp": "NBA",
-   "title": "Brooklyn Nets – San Antonio Spurs",
-   "via": "api-basketball"
+   "comp": "НБА",
+   "title": "Toronto Raptors – Los Angeles Clippers",
+   "via": "thesportsdb"
   },
   {
-   "extId": "bb-519946",
-   "date": "2026-12-24",
-   "time": "02:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "New York Knicks – Utah Jazz",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519947",
-   "date": "2026-12-24",
-   "time": "02:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Philadelphia 76ers – Houston Rockets",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519948",
-   "date": "2026-12-24",
+   "extId": "sdb-2602143",
+   "date": "2027-01-02",
    "time": "03:00",
    "sport": "bas",
-   "comp": "NBA",
-   "title": "New Orleans Pelicans – Oklahoma City Thunder",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519949",
-   "date": "2026-12-24",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Memphis Grizzlies – Toronto Raptors",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519950",
-   "date": "2026-12-24",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Milwaukee Bucks – Minnesota Timberwolves",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519951",
-   "date": "2026-12-24",
-   "time": "04:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Phoenix Suns – Indiana Pacers",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519952",
-   "date": "2026-12-24",
-   "time": "05:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Los Angeles Lakers – Denver Nuggets",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519953",
-   "date": "2026-12-24",
-   "time": "05:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Sacramento Kings – Dallas Mavericks",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519954",
-   "date": "2026-12-24",
-   "time": "05:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Los Angeles Clippers – Golden State Warriors",
-   "via": "api-basketball"
+   "comp": "НБА",
+   "title": "Milwaukee Bucks – Philadelphia 76ers",
+   "via": "thesportsdb"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-XYecw7-YPJdKA70COgt0",
-   "date": "2026-12-23",
+   "extId": "ten-eSB1nCUHoY6sNR6yaxI9",
+   "date": "2026-12-24",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-23",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-23"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-23"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-23"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-23"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-23"
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "links": [
