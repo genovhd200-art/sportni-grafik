@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T11:25:51.866Z",
+ "generatedAt": "2026-12-25T07:12:56.134Z",
  "from": "2026-12-24",
  "to": "2027-01-24",
  "timezone": "Europe/Sofia",
- "count": 280,
+ "count": 281,
  "events": [
   {
    "date": "2026-11-11",
@@ -431,6 +431,21 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519961",
+   "date": "2026-12-26",
+   "time": "22:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Atlanta Hawks – Charlotte Hornets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-25"
   },
   {
    "source": "fill",
@@ -3693,5 +3708,6 @@
    "round": "кръг 17",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-25"
 }

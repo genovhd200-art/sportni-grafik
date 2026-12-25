@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T07:01:39.511Z",
- "runDate": "2026-12-24",
+ "generatedAt": "2026-12-25T07:12:56.133Z",
+ "runDate": "2026-12-25",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-24",
+  "from": "2026-12-25",
   "to": "2027-01-03"
  },
  "sources": [
@@ -57,9 +57,9 @@
   },
   {
    "name": "thesportsdb · Купа на Германия",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Купа на Германия: Купа на Германия: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · Първа лига",
@@ -69,9 +69,9 @@
   },
   {
    "name": "thesportsdb · МЛС",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "МЛС: МЛС: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Лига на нациите",
@@ -87,15 +87,15 @@
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": true,
-   "count": 6,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "НБА: НБА: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · НБЛ",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "НБЛ: НБЛ: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Формула 2",
@@ -124,7 +124,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 17,
+   "count": 7,
    "error": null
   },
   {
@@ -141,75 +141,32 @@
   }
  ],
  "totals": {
-  "fromSources": 97,
-  "added": 3,
+  "fromSources": 76,
+  "added": 1,
   "tennisNew": 1,
   "tennisPending": 18
  },
  "added": [
   {
-   "extId": "sdb-2602141",
-   "date": "2027-01-02",
-   "time": "02:30",
+   "extId": "bb-519961",
+   "date": "2026-12-26",
+   "time": "22:30",
    "sport": "bas",
-   "comp": "НБА",
-   "title": "Detroit Pistons – Orlando Magic",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602142",
-   "date": "2027-01-02",
-   "time": "02:30",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Toronto Raptors – Los Angeles Clippers",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2602143",
-   "date": "2027-01-02",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "НБА",
-   "title": "Milwaukee Bucks – Philadelphia 76ers",
-   "via": "thesportsdb"
+   "comp": "NBA",
+   "title": "Atlanta Hawks – Charlotte Hornets",
+   "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-eSB1nCUHoY6sNR6yaxI9",
-   "date": "2026-12-24",
+   "extId": "ten-yjxapwh4QzM1ObWjKce0",
+   "date": "2026-12-25",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-24",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-24"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-24"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-24"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-24"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-24"
-    }
-   ]
-  },
   {
    "date": "2026-12-25",
    "links": [
