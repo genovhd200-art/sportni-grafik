@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T07:12:56.133Z",
- "runDate": "2026-12-25",
+ "generatedAt": "2026-12-26T06:53:43.419Z",
+ "runDate": "2026-12-26",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-25",
+  "from": "2026-12-26",
   "to": "2027-01-03"
  },
  "sources": [
@@ -63,9 +63,9 @@
   },
   {
    "name": "thesportsdb · Първа лига",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Първа лига: Първа лига: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · МЛС",
@@ -81,15 +81,15 @@
   },
   {
    "name": "thesportsdb · Купа на африканските нации",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Купа на африканските нации: Купа на африканските нации: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": false,
-   "count": 0,
-   "error": "НБА: НБА: изчерпан лимит (429)"
+   "ok": true,
+   "count": 3,
+   "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
@@ -124,7 +124,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 7,
+   "count": 12,
    "error": null
   },
   {
@@ -141,57 +141,59 @@
   }
  ],
  "totals": {
-  "fromSources": 76,
-  "added": 1,
+  "fromSources": 84,
+  "added": 4,
   "tennisNew": 1,
   "tennisPending": 18
  },
  "added": [
   {
-   "extId": "bb-519961",
-   "date": "2026-12-26",
+   "extId": "bb-519962",
+   "date": "2026-12-27",
+   "time": "00:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Utah Jazz – Indiana Pacers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519963",
+   "date": "2026-12-27",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – New Orleans Pelicans",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519967",
+   "date": "2026-12-27",
+   "time": "05:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Clippers – Memphis Grizzlies",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519968",
+   "date": "2026-12-27",
    "time": "22:30",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Atlanta Hawks – Charlotte Hornets",
+   "title": "Houston Rockets – Oklahoma City Thunder",
    "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-yjxapwh4QzM1ObWjKce0",
-   "date": "2026-12-25",
+   "extId": "ten-LdNcgt9-Y_1h-22WMN38",
+   "date": "2026-12-26",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-25",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-25"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-25"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-25"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-25"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-25"
-    }
-   ]
-  },
   {
    "date": "2026-12-26",
    "links": [

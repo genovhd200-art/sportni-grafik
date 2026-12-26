@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25T11:30:20.624Z",
+ "generatedAt": "2026-12-26T06:53:43.419Z",
  "from": "2026-12-25",
  "to": "2027-01-25",
  "timezone": "Europe/Sofia",
- "count": 268,
+ "count": 272,
  "events": [
   {
    "date": "2026-11-11",
@@ -244,6 +244,36 @@
   },
   {
    "source": "fill",
+   "extId": "bb-519962",
+   "date": "2026-12-27",
+   "time": "00:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Utah Jazz – Indiana Pacers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519963",
+   "date": "2026-12-27",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Brooklyn Nets – New Orleans Pelicans",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2602096",
    "date": "2026-12-27",
    "time": "02:00",
@@ -288,6 +318,21 @@
    "addedAt": "2026-12-14"
   },
   {
+   "source": "fill",
+   "extId": "bb-519967",
+   "date": "2026-12-27",
+   "time": "05:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Clippers – Memphis Grizzlies",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-26"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560706",
    "date": "2026-12-27",
@@ -325,6 +370,21 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bb-519968",
+   "date": "2026-12-27",
+   "time": "22:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Houston Rockets – Oklahoma City Thunder",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-26"
   },
   {
    "source": "fill",
@@ -3529,5 +3589,6 @@
    "round": "кръг 22",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2026-12-26"
 }

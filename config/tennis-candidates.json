@@ -13,19 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-46iWZB22CgPBDTHs2Zck",
-  "date": "2026-12-11",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-11"
- },
- {
   "extId": "ten-ikVZ7YuzYFjdyZ6h_C_P",
   "date": "2026-12-12",
   "time": "00:00",
@@ -219,5 +206,18 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2026-12-25"
+ },
+ {
+  "extId": "ten-LdNcgt9-Y_1h-22WMN38",
+  "date": "2026-12-26",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2026-12-26"
  }
 ]
