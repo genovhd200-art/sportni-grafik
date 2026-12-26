@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26T06:53:43.419Z",
- "from": "2026-12-25",
- "to": "2027-01-25",
+ "generatedAt": "2026-12-26T10:57:29.926Z",
+ "from": "2026-12-26",
+ "to": "2027-01-26",
  "timezone": "Europe/Sofia",
- "count": 272,
+ "count": 270,
  "events": [
   {
    "date": "2026-11-11",
@@ -59,32 +59,6 @@
    "note": "група J, 3-ти кръг",
    "extId": "sofa-15923105",
    "source": "manual"
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519955",
-   "date": "2026-12-25",
-   "time": "19:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "New York Knicks – San Antonio Spurs",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519956",
-   "date": "2026-12-25",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Boston Celtics – Miami Heat",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -243,94 +217,82 @@
    "provisional": false
   },
   {
-   "source": "fill",
+   "source": "api-basketball",
    "extId": "bb-519962",
    "date": "2026-12-27",
    "time": "00:00",
    "sport": "bas",
    "comp": "NBA",
    "title": "Utah Jazz – Indiana Pacers",
-   "p": 2,
+   "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-26"
+   "provisional": false
   },
   {
-   "source": "fill",
+   "source": "api-basketball",
    "extId": "bb-519963",
    "date": "2026-12-27",
    "time": "01:00",
    "sport": "bas",
    "comp": "NBA",
    "title": "Brooklyn Nets – New Orleans Pelicans",
-   "p": 2,
+   "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-26"
+   "provisional": false
   },
   {
-   "source": "fill",
-   "extId": "sdb-2602096",
+   "source": "api-basketball",
+   "extId": "bb-519964",
    "date": "2026-12-27",
    "time": "02:00",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Orlando Magic – Toronto Raptors",
-   "p": 2,
-   "venue": "Kia Center",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": true,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-14"
+   "provisional": false
   },
   {
-   "source": "fill",
-   "extId": "sdb-2602097",
+   "source": "api-basketball",
+   "extId": "bb-519965",
    "date": "2026-12-27",
    "time": "03:00",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Chicago Bulls – Detroit Pistons",
-   "p": 2,
-   "venue": "United Center",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-14"
+   "provisional": false
   },
   {
-   "source": "fill",
-   "extId": "sdb-2602098",
+   "source": "api-basketball",
+   "extId": "bb-519966",
    "date": "2026-12-27",
    "time": "03:00",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Dallas Mavericks – Phoenix Suns",
-   "p": 2,
-   "venue": "American Airlines Center",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-14"
+   "provisional": false
   },
   {
-   "source": "fill",
+   "source": "api-basketball",
    "extId": "bb-519967",
    "date": "2026-12-27",
    "time": "05:30",
    "sport": "bas",
    "comp": "NBA",
    "title": "Los Angeles Clippers – Memphis Grizzlies",
-   "p": 2,
+   "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-26"
+   "provisional": false
   },
   {
    "source": "football-data",
@@ -372,19 +334,17 @@
    "provisional": false
   },
   {
-   "source": "fill",
+   "source": "api-basketball",
    "extId": "bb-519968",
    "date": "2026-12-27",
    "time": "22:30",
    "sport": "bas",
    "comp": "NBA",
    "title": "Houston Rockets – Oklahoma City Thunder",
-   "p": 2,
+   "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-26"
+   "provisional": false
   },
   {
    "source": "fill",
@@ -3589,6 +3549,5 @@
    "round": "кръг 22",
    "provisional": false
   }
- ],
- "lastFill": "2026-12-26"
+ ]
 }
