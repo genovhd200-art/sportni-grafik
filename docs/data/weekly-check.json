@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-20T20:51:01.629Z",
- "runDate": "2026-12-20",
+ "generatedAt": "2026-12-27T21:26:30.794Z",
+ "runDate": "2026-12-27",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-21",
-  "to": "2026-12-27"
+  "from": "2026-12-28",
+  "to": "2027-01-03"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 12,
+   "count": 48,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
   {
    "name": "Гръцка Супер лига",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "name": "Израелска Премиер лига",
    "ok": true,
-   "count": 0,
+   "count": 4,
    "error": null
   },
   {
@@ -70,86 +70,86 @@
   {
    "name": "Турска Първа лига",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Португалска Примейра",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "name": "Сръбска Супер лига",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Сръбска Супер лига: Сръбска Супер лига: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "Руска Премиер лига",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Руска Премиер лига: Руска Премиер лига: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "Румънска лига, жени",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Румънска лига, жени: Румънска лига, жени: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "Саудитска Про лига",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "name": "Хонконгска Премиер лига",
-   "ok": false,
-   "count": 0,
-   "error": "Хонконгска Премиер лига: Хонконгска Премиер лига: изчерпан лимит (429)"
-  },
-  {
-   "name": "Грузинска Еровнули лига",
-   "ok": false,
-   "count": 0,
-   "error": "Грузинска Еровнули лига: Грузинска Еровнули лига: изчерпан лимит (429)"
-  },
-  {
-   "name": "Молдовска Национална дивизия",
-   "ok": false,
-   "count": 0,
-   "error": "Молдовска Национална дивизия: Молдовска Национална дивизия: изчерпан лимит (429)"
-  },
-  {
-   "name": "Виетнамска V.League 1",
-   "ok": false,
-   "count": 0,
-   "error": "Виетнамска V.League 1: Виетнамска V.League 1: изчерпан лимит (429)"
-  },
-  {
-   "name": "Италианска СуперЛега",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
-   "name": "Турска Ефелер лига",
+   "name": "Грузинска Еровнули лига",
+   "ok": true,
+   "count": 0,
+   "error": null
+  },
+  {
+   "name": "Молдовска Национална дивизия",
+   "ok": true,
+   "count": 0,
+   "error": null
+  },
+  {
+   "name": "Виетнамска V.League 1",
+   "ok": true,
+   "count": 0,
+   "error": null
+  },
+  {
+   "name": "Италианска СуперЛега",
    "ok": true,
    "count": 3,
    "error": null
   },
   {
-   "name": "Полска ПлюсЛига",
-   "ok": false,
+   "name": "Турска Ефелер лига",
+   "ok": true,
    "count": 0,
-   "error": "Полска ПлюсЛига: Полска ПлюсЛига: изчерпан лимит (429)"
+   "error": null
+  },
+  {
+   "name": "Полска ПлюсЛига",
+   "ok": true,
+   "count": 2,
+   "error": null
   },
   {
    "name": "Руска Суперлига (волейбол)",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Руска Суперлига (волейбол): Руска Суперлига (волейбол): изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "weekly-scrape",
@@ -159,150 +159,213 @@
   }
  ],
  "totals": {
-  "fromSources": 20,
-  "inTable": 50,
-  "added": 8,
+  "fromSources": 59,
+  "inTable": 90,
+  "added": 11,
   "moved": 0,
-  "dropped": 7,
+  "dropped": 11,
   "manualUntouched": 0
  },
  "added": [
   {
-   "extId": "sdb-2540003",
-   "date": "2026-12-23",
+   "extId": "sdb-2493653",
+   "date": "2026-12-29",
    "time": "20:00",
    "sport": "fut",
-   "comp": "Гръцка Супер лига",
-   "title": "Olympiacos – AEK Athens",
+   "comp": "Израелска Премиер лига",
+   "title": "Maccabi Tel Aviv – Hapoel Be'er Sheva",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2528997",
-   "date": "2026-12-21",
-   "time": "16:00",
+   "extId": "sdb-2493657",
+   "date": "2026-12-29",
+   "time": "20:00",
    "sport": "fut",
-   "comp": "Турска Първа лига",
-   "title": "Mardin 1969 – Pendikspor",
+   "comp": "Израелска Премиер лига",
+   "title": "Hapoel Ramat Gan – Hapoel Tel-Aviv",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2514074",
-   "date": "2026-12-27",
-   "time": "17:30",
+   "extId": "sdb-2493660",
+   "date": "2027-01-02",
+   "time": "20:00",
    "sport": "fut",
-   "comp": "Португалска Примейра",
-   "title": "Santa Clara – Estrela Amadora",
+   "comp": "Израелска Премиер лига",
+   "title": "Hapoel Be'er Sheva – Hapoel Petah Tikva",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2554240",
-   "date": "2026-12-26",
-   "time": "19:30",
+   "extId": "sdb-2493665",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Израелска Премиер лига",
+   "title": "Hapoel Tel-Aviv – Maccabi Tel Aviv",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2573448",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "sport": "fut",
+   "comp": "Саудитска Про лига",
+   "title": "Al-Ittihad – Al-Taawoun",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2553793",
+   "date": "2027-01-02",
+   "time": "09:00",
+   "sport": "fut",
+   "comp": "Хонконгска Премиер лига",
+   "title": "Eastern District – Lee Man",
+   "source": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2554244",
+   "date": "2027-01-02",
+   "time": "21:30",
    "sport": "vol",
    "comp": "Италианска СуперЛега",
-   "title": "Volley Lube – Verona Volley",
+   "title": "Volley Perugia – Powervolley Milano",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2554239",
-   "date": "2026-12-27",
+   "extId": "sdb-2554242",
+   "date": "2027-01-03",
    "time": "19:00",
    "sport": "vol",
    "comp": "Италианска СуперЛега",
-   "title": "Powervolley Milano – Volley Milano",
+   "title": "Volley Milano – Volley Prata",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626103",
-   "date": "2026-12-22",
-   "time": "18:00",
+   "extId": "sdb-2554303",
+   "date": "2027-01-03",
+   "time": "19:00",
    "sport": "vol",
-   "comp": "Турска Ефелер лига",
-   "title": "Halkbank Ankara – İstanbul BB",
+   "comp": "Италианска СуперЛега",
+   "title": "Volley Lube – Cuneo Volley",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626104",
-   "date": "2026-12-26",
-   "time": "12:00",
+   "extId": "sdb-2554008",
+   "date": "2027-01-02",
+   "time": "16:00",
    "sport": "vol",
-   "comp": "Турска Ефелер лига",
-   "title": "Gebze Belediyespor – Halkbank Ankara",
+   "comp": "Полска ПлюсЛига",
+   "title": "Bogdanka LUK Lublin – ZAKSA Kędzierzyn-Koźle",
    "source": "thesportsdb"
   },
   {
-   "extId": "sdb-2626107",
-   "date": "2026-12-26",
-   "time": "15:30",
+   "extId": "sdb-2554005",
+   "date": "2027-01-03",
+   "time": "19:00",
    "sport": "vol",
-   "comp": "Турска Ефелер лига",
-   "title": "İstanbul BB – Onikişubat Belediyespor",
+   "comp": "Полска ПлюсЛига",
+   "title": "Ślepsk Suwałki – Jastrzębie Barkom",
    "source": "thesportsdb"
   }
  ],
  "moved": [],
  "dropped": [
   {
-   "extId": "bb-519920",
-   "title": "Cleveland Cavaliers – Utah Jazz",
+   "extId": "bb-519969",
+   "title": "Cleveland Cavaliers – Washington Wizards",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "01:00",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519921",
-   "title": "Miami Heat – Sacramento Kings",
+   "extId": "bb-519970",
+   "title": "Miami Heat – Charlotte Hornets",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "01:00",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519922",
-   "title": "Atlanta Hawks – Oklahoma City Thunder",
+   "extId": "bb-519971",
+   "title": "New York Knicks – Brooklyn Nets",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
+   "time": "01:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519972",
+   "title": "Orlando Magic – Milwaukee Bucks",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-28",
+   "time": "01:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519973",
+   "title": "Sacramento Kings – Utah Jazz",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-28",
+   "time": "01:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519974",
+   "title": "Detroit Pistons – Portland Trail Blazers",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-28",
    "time": "02:00",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519923",
-   "title": "New Orleans Pelicans – San Antonio Spurs",
+   "extId": "bb-519975",
+   "title": "San Antonio Spurs – Atlanta Hawks",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "02:00",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519924",
-   "title": "Boston Celtics – Detroit Pistons",
+   "extId": "bb-519976",
+   "title": "Denver Nuggets – Indiana Pacers",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "time": "03:00",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519925",
-   "title": "Milwaukee Bucks – Golden State Warriors",
+   "extId": "bb-519977",
+   "title": "Golden State Warriors – Minnesota Timberwolves",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
-   "time": "03:00",
+   "date": "2026-12-28",
+   "time": "03:30",
    "source": "api-basketball"
   },
   {
-   "extId": "bb-519926",
-   "title": "Los Angeles Clippers – Indiana Pacers",
+   "extId": "bb-519978",
+   "title": "Los Angeles Clippers – Philadelphia 76ers",
    "comp": "NBA",
    "sport": "bas",
-   "date": "2026-12-21",
-   "time": "05:00",
+   "date": "2026-12-28",
+   "time": "04:00",
+   "source": "api-basketball"
+  },
+  {
+   "extId": "bb-519979",
+   "title": "Los Angeles Lakers – Memphis Grizzlies",
+   "comp": "NBA",
+   "sport": "bas",
+   "date": "2026-12-28",
+   "time": "04:00",
    "source": "api-basketball"
   }
  ],
