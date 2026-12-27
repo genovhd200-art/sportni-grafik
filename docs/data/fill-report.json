@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-26T06:53:43.419Z",
- "runDate": "2026-12-26",
+ "generatedAt": "2026-12-27T06:43:06.981Z",
+ "runDate": "2026-12-27",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-26",
+  "from": "2026-12-27",
   "to": "2027-01-03"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 58,
+   "count": 51,
    "error": null
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "thesportsdb · НБА",
    "ok": true,
-   "count": 3,
+   "count": 15,
    "error": null
   },
   {
@@ -124,7 +124,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 12,
+   "count": 19,
    "error": null
   },
   {
@@ -141,84 +141,212 @@
   }
  ],
  "totals": {
-  "fromSources": 84,
-  "added": 4,
+  "fromSources": 96,
+  "added": 21,
   "tennisNew": 1,
   "tennisPending": 18
  },
  "added": [
   {
-   "extId": "bb-519962",
-   "date": "2026-12-27",
-   "time": "00:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Utah Jazz – Indiana Pacers",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519963",
-   "date": "2026-12-27",
+   "extId": "bb-519969",
+   "date": "2026-12-28",
    "time": "01:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Brooklyn Nets – New Orleans Pelicans",
+   "title": "Cleveland Cavaliers – Washington Wizards",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-519967",
-   "date": "2026-12-27",
-   "time": "05:30",
+   "extId": "bb-519970",
+   "date": "2026-12-28",
+   "time": "01:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Los Angeles Clippers – Memphis Grizzlies",
+   "title": "Miami Heat – Charlotte Hornets",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-519968",
-   "date": "2026-12-27",
-   "time": "22:30",
+   "extId": "bb-519971",
+   "date": "2026-12-28",
+   "time": "01:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Houston Rockets – Oklahoma City Thunder",
+   "title": "New York Knicks – Brooklyn Nets",
    "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519972",
+   "date": "2026-12-28",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Orlando Magic – Milwaukee Bucks",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519973",
+   "date": "2026-12-28",
+   "time": "01:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Sacramento Kings – Utah Jazz",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "sdb-2602106",
+   "date": "2026-12-28",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Detroit Pistons – Portland Trail Blazers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602107",
+   "date": "2026-12-28",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "San Antonio Spurs – Atlanta Hawks",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602108",
+   "date": "2026-12-28",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Denver Nuggets – Indiana Pacers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "bb-519977",
+   "date": "2026-12-28",
+   "time": "03:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Golden State Warriors – Minnesota Timberwolves",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519978",
+   "date": "2026-12-28",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Clippers – Philadelphia 76ers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519979",
+   "date": "2026-12-28",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Lakers – Memphis Grizzlies",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-524639",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Rilski Sportist – Minyor",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "sdb-2602112",
+   "date": "2026-12-29",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Toronto Raptors – New Orleans Pelicans",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602113",
+   "date": "2026-12-29",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Boston Celtics – Cleveland Cavaliers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602114",
+   "date": "2026-12-29",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Phoenix Suns – Golden State Warriors",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602116",
+   "date": "2026-12-30",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Indiana Pacers – Los Angeles Clippers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602117",
+   "date": "2026-12-30",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Charlotte Hornets – Orlando Magic",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602118",
+   "date": "2026-12-30",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Atlanta Hawks – Chicago Bulls",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602125",
+   "date": "2026-12-31",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Detroit Pistons – New Orleans Pelicans",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602126",
+   "date": "2026-12-31",
+   "time": "02:30",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Toronto Raptors – Washington Wizards",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602127",
+   "date": "2026-12-31",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Chicago Bulls – Boston Celtics",
+   "via": "thesportsdb"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-LdNcgt9-Y_1h-22WMN38",
-   "date": "2026-12-26",
+   "extId": "ten-lKBDc8Taj3HNC0NfwELn",
+   "date": "2026-12-27",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-26",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-26"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-26"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-26"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-26"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-26"
-    }
-   ]
-  },
   {
    "date": "2026-12-27",
    "links": [
