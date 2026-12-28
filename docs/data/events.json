@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T21:26:30.795Z",
+ "generatedAt": "2026-12-28T07:43:05.677Z",
  "from": "2026-12-27",
  "to": "2027-01-27",
  "timezone": "Europe/Sofia",
- "count": 307,
+ "count": 336,
  "events": [
   {
    "date": "2026-11-11",
@@ -372,6 +372,21 @@
   },
   {
    "source": "fill",
+   "extId": "bb-524639",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Rilski Sportist – Minyor",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2602112",
    "date": "2026-12-29",
    "time": "02:30",
@@ -417,6 +432,21 @@
   },
   {
    "source": "fill",
+   "extId": "bb-519983",
+   "date": "2026-12-29",
+   "time": "05:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Denver Nuggets – Minnesota Timberwolves",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2611827",
    "date": "2026-12-29",
    "time": "14:00",
@@ -459,6 +489,51 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-21"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524636",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Cherno More – Botev Academic",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524637",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Lok. Plovdiv – Levski",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-524638",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "NBL",
+   "title": "Polytechnica – Botev 2012",
+   "p": 3,
+   "venue": "Bulgaria",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "fill",
@@ -1703,6 +1778,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "sdb-2654323",
+   "date": "2027-01-05",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Rayo Majadahonda – Atlético Madrid",
+   "p": 1,
+   "venue": "Miniestadio Cerro del Espino",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560739",
    "date": "2027-01-05",
@@ -1755,6 +1845,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "sdb-2654325",
+   "date": "2027-01-06",
+   "time": "17:30",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Antequera – Real Sociedad",
+   "p": 1,
+   "venue": "Estadio El Maulí",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558466",
    "date": "2027-01-06",
@@ -1766,6 +1871,37 @@
    "venue": "",
    "round": "кръг 18",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "el-U2026_206",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "sport": "bas",
+   "comp": "Еврокъп",
+   "title": "Balkan – BOSNA",
+   "p": 1,
+   "venue": "ARENA BOTEVGRAD",
+   "round": "кръг 13",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2654318",
+   "date": "2027-01-06",
+   "time": "19:45",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Athletic Bilbao – Deportivo de A Coruña",
+   "p": 3,
+   "venue": "San Mamés Barria",
+   "round": "кръг 16",
+   "provisional": false,
+   "note": "треньор П. Гайдаров",
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -1807,6 +1943,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "el-E2026_201",
+   "date": "2027-01-06",
+   "time": "21:30",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Barca – Besiktas",
+   "p": 2,
+   "venue": "PALAU BLAUGRANA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558467",
    "date": "2027-01-06",
@@ -1818,6 +1969,21 @@
    "venue": "",
    "round": "кръг 18",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2654320",
+   "date": "2027-01-06",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "CE Europa – Real Madrid",
+   "p": 1,
+   "venue": "Camp Municipal de Fútbol Nou Sardenya",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -1833,6 +1999,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "el-E2026_203",
+   "date": "2027-01-07",
+   "time": "19:20",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Maccabi – Panathinaikos",
+   "p": 2,
+   "venue": "SPYROS KYPRIANOU ATHLETIC CENTER",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558460",
    "date": "2027-01-07",
@@ -1844,6 +2025,96 @@
    "venue": "",
    "round": "кръг 18",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_204",
+   "date": "2027-01-07",
+   "time": "19:30",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Efes – Fenerbahce",
+   "p": 2,
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2654324",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Castellón – Real Betis",
+   "p": 1,
+   "venue": "Estadio Castalia",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_202",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Zalgiris – Paris",
+   "p": 2,
+   "venue": "ZALGIRIO ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2654321",
+   "date": "2027-01-07",
+   "time": "21:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Tenerife – Sevilla",
+   "p": 1,
+   "venue": "Estadio Heliodoro Rodríguez López",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_206",
+   "date": "2027-01-07",
+   "time": "21:30",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Valencia – Partizan",
+   "p": 2,
+   "venue": "ROIG ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_205",
+   "date": "2027-01-07",
+   "time": "21:30",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Milan – Hapoel",
+   "p": 2,
+   "venue": "UNIPOL FORUM",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -1859,6 +2130,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "el-E2026_210",
+   "date": "2027-01-07",
+   "time": "21:45",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Real – Olympiacos",
+   "p": 3,
+   "venue": "MOVISTAR ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-560734",
    "date": "2027-01-07",
@@ -1872,6 +2158,66 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "sdb-2654319",
+   "date": "2027-01-07",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Valencia – Deportivo Alavés",
+   "p": 1,
+   "venue": "Estadio de Mestalla",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "sdb-2654322",
+   "date": "2027-01-07",
+   "time": "22:00",
+   "sport": "fut",
+   "comp": "Купа на краля",
+   "title": "Sporting de Gijón – Barcelona",
+   "p": 1,
+   "venue": "Estadio El Molinón",
+   "round": "кръг 16",
+   "provisional": false,
+   "via": "thesportsdb",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_208",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Dubai – Bayern",
+   "p": 2,
+   "venue": "COCA-COLA ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_207",
+   "date": "2027-01-08",
+   "time": "21:00",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Crvena – ASVEL",
+   "p": 2,
+   "venue": "BELGRADE ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-565908",
    "date": "2027-01-08",
@@ -1883,6 +2229,21 @@
    "venue": "",
    "round": "кръг 15",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "el-E2026_209",
+   "date": "2027-01-08",
+   "time": "21:30",
+   "sport": "bas",
+   "comp": "Евролига",
+   "title": "Baskonia – Virtus",
+   "p": 2,
+   "venue": "BUESA ARENA",
+   "round": "кръг 21",
+   "provisional": false,
+   "via": "euroleague",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -2002,6 +2363,36 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "bvf-65-2027-01-09-levski-sofia-pirin",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Суперлига (волейбол)",
+   "title": "Levski-Sofia – Pirin",
+   "p": 3,
+   "venue": "Levski-Sofia",
+   "round": "",
+   "provisional": false,
+   "via": "bvf",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "source": "fill",
+   "extId": "bvf-65-2027-01-09-cska-slavia",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Суперлига (волейбол)",
+   "title": "CSKA – Slavia",
+   "p": 2,
+   "venue": "Vasil Simov",
+   "round": "",
+   "provisional": false,
+   "via": "bvf",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-558458",
    "date": "2027-01-09",
@@ -2013,6 +2404,21 @@
    "venue": "",
    "round": "кръг 19",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bvf-65-2027-01-09-neftohimik2010-deyasport",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "sport": "vol",
+   "comp": "Суперлига (волейбол)",
+   "title": "Neftohimik 2010 – Deya Sport",
+   "p": 2,
+   "venue": "Mladost",
+   "round": "",
+   "provisional": false,
+   "via": "bvf",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -2119,6 +2525,21 @@
    "provisional": false
   },
   {
+   "source": "fill",
+   "extId": "bvf-65-2027-01-10-metalurg-beroe2016",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "sport": "vol",
+   "comp": "Суперлига (волейбол)",
+   "title": "Metalurg – Beroe 2016",
+   "p": 2,
+   "venue": "Boris Gyuderov",
+   "round": "",
+   "provisional": false,
+   "via": "bvf",
+   "addedAt": "2026-12-28"
+  },
+  {
    "source": "football-data",
    "extId": "fd-564816",
    "date": "2027-01-10",
@@ -2143,6 +2564,21 @@
    "venue": "",
    "round": "кръг 19",
    "provisional": false
+  },
+  {
+   "source": "fill",
+   "extId": "bvf-65-2027-01-10-montanavolley-lokomotivavia",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "sport": "vol",
+   "comp": "Суперлига (волейбол)",
+   "title": "Montana Volley – Lokomotiv Avia",
+   "p": 2,
+   "venue": "Mladost",
+   "round": "",
+   "provisional": false,
+   "via": "bvf",
+   "addedAt": "2026-12-28"
   },
   {
    "source": "football-data",
@@ -4082,5 +4518,6 @@
    "provisional": false
   }
  ],
- "lastWeeklyCheck": "2026-12-27"
+ "lastWeeklyCheck": "2026-12-27",
+ "lastFill": "2026-12-28"
 }
