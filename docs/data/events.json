@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28T07:43:05.677Z",
- "from": "2026-12-27",
- "to": "2027-01-27",
+ "generatedAt": "2026-12-28T13:00:20.387Z",
+ "from": "2026-12-28",
+ "to": "2027-01-28",
  "timezone": "Europe/Sofia",
- "count": 336,
+ "count": 311,
  "events": [
   {
    "date": "2026-11-11",
@@ -62,136 +62,6 @@
   },
   {
    "source": "api-basketball",
-   "extId": "bb-519962",
-   "date": "2026-12-27",
-   "time": "00:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Utah Jazz – Indiana Pacers",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519963",
-   "date": "2026-12-27",
-   "time": "01:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Brooklyn Nets – New Orleans Pelicans",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519964",
-   "date": "2026-12-27",
-   "time": "02:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Orlando Magic – Toronto Raptors",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519965",
-   "date": "2026-12-27",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Chicago Bulls – Detroit Pistons",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519966",
-   "date": "2026-12-27",
-   "time": "03:00",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Dallas Mavericks – Phoenix Suns",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519967",
-   "date": "2026-12-27",
-   "time": "05:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Los Angeles Clippers – Memphis Grizzlies",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "football-data",
-   "extId": "fd-560706",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "sport": "fut",
-   "comp": "Висша лига",
-   "title": "Coventry City – Chelsea",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 17",
-   "provisional": false
-  },
-  {
-   "source": "football-data",
-   "extId": "fd-560703",
-   "date": "2026-12-27",
-   "time": "18:30",
-   "sport": "fut",
-   "comp": "Висша лига",
-   "title": "Man United – Nottingham",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 17",
-   "provisional": false
-  },
-  {
-   "source": "football-data",
-   "extId": "fd-560704",
-   "date": "2026-12-27",
-   "time": "21:00",
-   "sport": "fut",
-   "comp": "Висша лига",
-   "title": "Crystal Palace – Arsenal",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 17",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
-   "extId": "bb-519968",
-   "date": "2026-12-27",
-   "time": "22:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Houston Rockets – Oklahoma City Thunder",
-   "p": 1,
-   "venue": "USA",
-   "round": "",
-   "provisional": false
-  },
-  {
-   "source": "api-basketball",
    "extId": "bb-519969",
    "date": "2026-12-28",
    "time": "01:00",
@@ -201,9 +71,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -216,9 +84,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -231,9 +97,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -246,9 +110,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -261,9 +123,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -276,9 +136,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -291,9 +149,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -306,9 +162,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -321,9 +175,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -336,9 +188,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "api-basketball",
@@ -351,9 +201,7 @@
    "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "dropped": true,
-   "droppedAt": "2026-12-27"
+   "provisional": false
   },
   {
    "source": "fill",
@@ -371,79 +219,56 @@
    "addedAt": "2026-12-21"
   },
   {
-   "source": "fill",
-   "extId": "bb-524639",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Rilski Sportist – Minyor",
-   "p": 3,
-   "venue": "Bulgaria",
-   "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-28"
-  },
-  {
-   "source": "fill",
-   "extId": "sdb-2602112",
+   "source": "api-basketball",
+   "extId": "bb-519980",
    "date": "2026-12-29",
    "time": "02:30",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Toronto Raptors – New Orleans Pelicans",
-   "p": 2,
-   "venue": "Scotiabank Arena",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-27"
+   "provisional": false
   },
   {
-   "source": "fill",
-   "extId": "sdb-2602113",
+   "source": "api-basketball",
+   "extId": "bb-519981",
    "date": "2026-12-29",
    "time": "03:00",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Boston Celtics – Cleveland Cavaliers",
-   "p": 2,
-   "venue": "TD Garden",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-27"
+   "provisional": false
   },
   {
-   "source": "fill",
-   "extId": "sdb-2602114",
+   "source": "api-basketball",
+   "extId": "bb-519982",
    "date": "2026-12-29",
    "time": "04:00",
    "sport": "bas",
-   "comp": "НБА",
+   "comp": "NBA",
    "title": "Phoenix Suns – Golden State Warriors",
-   "p": 2,
-   "venue": "PHX Arena",
+   "p": 1,
+   "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "thesportsdb",
-   "addedAt": "2026-12-27"
+   "provisional": false
   },
   {
-   "source": "fill",
+   "source": "api-basketball",
    "extId": "bb-519983",
    "date": "2026-12-29",
    "time": "05:30",
    "sport": "bas",
    "comp": "NBA",
    "title": "Denver Nuggets – Minnesota Timberwolves",
-   "p": 2,
+   "p": 1,
    "venue": "USA",
    "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-28"
+   "provisional": false
   },
   {
    "source": "fill",
@@ -492,51 +317,6 @@
   },
   {
    "source": "fill",
-   "extId": "bb-524636",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Cherno More – Botev Academic",
-   "p": 3,
-   "venue": "Bulgaria",
-   "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-28"
-  },
-  {
-   "source": "fill",
-   "extId": "bb-524637",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Lok. Plovdiv – Levski",
-   "p": 3,
-   "venue": "Bulgaria",
-   "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-28"
-  },
-  {
-   "source": "fill",
-   "extId": "bb-524638",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Polytechnica – Botev 2012",
-   "p": 3,
-   "venue": "Bulgaria",
-   "round": "",
-   "provisional": false,
-   "via": "api-basketball",
-   "addedAt": "2026-12-28"
-  },
-  {
-   "source": "fill",
    "extId": "sdb-2611826",
    "date": "2026-12-29",
    "time": "18:30",
@@ -564,34 +344,6 @@
    "provisional": false,
    "via": "euroleague",
    "addedAt": "2026-12-21"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2493653",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Maccabi Tel Aviv – Hapoel Be'er Sheva",
-   "p": 3,
-   "venue": "Bloomfield Stadium",
-   "round": "кръг 16",
-   "provisional": false,
-   "note": "Й. Стоянов"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2493657",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Hapoel Ramat Gan – Hapoel Tel-Aviv",
-   "p": 1,
-   "venue": "Ramat Gan Stadium",
-   "round": "кръг 16",
-   "provisional": false,
-   "note": "А. Краев"
   },
   {
    "source": "fill",
@@ -964,20 +716,6 @@
    "addedAt": "2026-12-27"
   },
   {
-   "source": "thesportsdb",
-   "extId": "sdb-2573448",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "sport": "fut",
-   "comp": "Саудитска Про лига",
-   "title": "Al-Ittihad – Al-Taawoun",
-   "p": 3,
-   "venue": "King Abdullah Sports City",
-   "round": "кръг 17",
-   "provisional": false,
-   "note": "Марин Петков"
-  },
-  {
    "source": "football-data",
    "extId": "fd-560724",
    "date": "2027-01-01",
@@ -1034,20 +772,6 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-24"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2553793",
-   "date": "2027-01-02",
-   "time": "09:00",
-   "sport": "fut",
-   "comp": "Хонконгска Премиер лига",
-   "title": "Eastern District – Lee Man",
-   "p": 3,
-   "venue": "Siu Sai Wan Sports Ground",
-   "round": "кръг 15",
-   "provisional": false,
-   "note": "Б. Краев"
   },
   {
    "source": "football-data",
@@ -1113,20 +837,6 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2554008",
-   "date": "2027-01-02",
-   "time": "16:00",
-   "sport": "vol",
-   "comp": "Полска ПлюсЛига",
-   "title": "Bogdanka LUK Lublin – ZAKSA Kędzierzyn-Koźle",
-   "p": 3,
-   "venue": "",
-   "round": "кръг 14",
-   "provisional": false,
-   "note": "Ал. Грозданов"
   },
   {
    "source": "football-data",
@@ -1257,48 +967,6 @@
    "venue": "",
    "round": "кръг 18",
    "provisional": false
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2493660",
-   "date": "2027-01-02",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Hapoel Be'er Sheva – Hapoel Petah Tikva",
-   "p": 3,
-   "venue": "Turner Stadium",
-   "round": "кръг 17",
-   "provisional": false,
-   "note": "Й. Стоянов"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2493665",
-   "date": "2027-01-02",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Израелска Премиер лига",
-   "title": "Hapoel Tel-Aviv – Maccabi Tel Aviv",
-   "p": 1,
-   "venue": "Bloomfield Stadium",
-   "round": "кръг 17",
-   "provisional": false,
-   "note": "А. Краев"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2554244",
-   "date": "2027-01-02",
-   "time": "21:30",
-   "sport": "vol",
-   "comp": "Италианска СуперЛега",
-   "title": "Volley Perugia – Powervolley Milano",
-   "p": 2,
-   "venue": "PalaEvangelisti",
-   "round": "кръг 13",
-   "provisional": false,
-   "note": "Г. Татаров"
   },
   {
    "source": "football-data",
@@ -1565,48 +1233,6 @@
    "venue": "",
    "round": "кръг 17",
    "provisional": false
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2554242",
-   "date": "2027-01-03",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Италианска СуперЛега",
-   "title": "Volley Milano – Volley Prata",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 13",
-   "provisional": false,
-   "note": "Г. Татаров"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2554303",
-   "date": "2027-01-03",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Италианска СуперЛега",
-   "title": "Volley Lube – Cuneo Volley",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 13",
-   "provisional": false,
-   "note": "Ал. Николов, С. Николов"
-  },
-  {
-   "source": "thesportsdb",
-   "extId": "sdb-2554005",
-   "date": "2027-01-03",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Полска ПлюсЛига",
-   "title": "Ślepsk Suwałki – Jastrzębie Barkom",
-   "p": 2,
-   "venue": "",
-   "round": "кръг 14",
-   "provisional": false,
-   "note": "А. Аспарухов"
   },
   {
    "source": "football-data",
@@ -4517,7 +4143,5 @@
    "round": "кръг 8",
    "provisional": false
   }
- ],
- "lastWeeklyCheck": "2026-12-27",
- "lastFill": "2026-12-28"
+ ]
 }
