@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28T07:43:05.676Z",
- "runDate": "2026-12-28",
+ "generatedAt": "2026-12-29T08:02:00.519Z",
+ "runDate": "2026-12-29",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-28",
+  "from": "2026-12-29",
   "to": "2027-01-10"
  },
  "sources": [
@@ -81,9 +81,9 @@
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": false,
-   "count": 0,
-   "error": "НБА: НБА: изчерпан лимит (429)"
+   "ok": true,
+   "count": 24,
+   "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
@@ -118,7 +118,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 21,
+   "count": 18,
    "error": null
   },
   {
@@ -135,30 +135,12 @@
   }
  ],
  "totals": {
-  "fromSources": 151,
-  "added": 29,
+  "fromSources": 172,
+  "added": 18,
   "tennisNew": 1,
   "tennisPending": 18
  },
  "added": [
-  {
-   "extId": "bb-524639",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "sport": "bas",
-   "comp": "NBL",
-   "title": "Rilski Sportist – Minyor",
-   "via": "api-basketball"
-  },
-  {
-   "extId": "bb-519983",
-   "date": "2026-12-29",
-   "time": "05:30",
-   "sport": "bas",
-   "comp": "NBA",
-   "title": "Denver Nuggets – Minnesota Timberwolves",
-   "via": "api-basketball"
-  },
   {
    "extId": "bb-524636",
    "date": "2026-12-29",
@@ -187,257 +169,151 @@
    "via": "api-basketball"
   },
   {
-   "extId": "sdb-2654323",
+   "extId": "bb-519987",
+   "date": "2026-12-30",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Dallas Mavericks – Miami Heat",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519988",
+   "date": "2026-12-30",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Memphis Grizzlies – San Antonio Spurs",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519989",
+   "date": "2026-12-30",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Oklahoma City Thunder – Milwaukee Bucks",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519990",
+   "date": "2026-12-30",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Portland Trail Blazers – Brooklyn Nets",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519991",
+   "date": "2026-12-30",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Sacramento Kings – Philadelphia 76ers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-519992",
+   "date": "2026-12-30",
+   "time": "05:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Los Angeles Lakers – Houston Rockets",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "sdb-2602137",
+   "date": "2027-01-01",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "New Orleans Pelicans – Los Angeles Lakers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602138",
+   "date": "2027-01-01",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Oklahoma City Thunder – Miami Heat",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602139",
+   "date": "2027-01-01",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Phoenix Suns – New York Knicks",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602159",
+   "date": "2027-01-04",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Houston Rockets – Cleveland Cavaliers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602160",
+   "date": "2027-01-04",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Minnesota Timberwolves – San Antonio Spurs",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602161",
+   "date": "2027-01-04",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Toronto Raptors – Los Angeles Lakers",
+   "via": "thesportsdb"
+  },
+  {
+   "extId": "sdb-2602164",
    "date": "2027-01-05",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Rayo Majadahonda – Atlético Madrid",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Philadelphia 76ers – Atlanta Hawks",
    "via": "thesportsdb"
   },
   {
-   "extId": "sdb-2654325",
-   "date": "2027-01-06",
-   "time": "17:30",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Antequera – Real Sociedad",
+   "extId": "sdb-2602165",
+   "date": "2027-01-05",
+   "time": "02:00",
+   "sport": "bas",
+   "comp": "НБА",
+   "title": "Indiana Pacers – Chicago Bulls",
    "via": "thesportsdb"
   },
   {
-   "extId": "el-U2026_206",
-   "date": "2027-01-06",
-   "time": "19:00",
+   "extId": "sdb-2602166",
+   "date": "2027-01-05",
+   "time": "03:00",
    "sport": "bas",
-   "comp": "Еврокъп",
-   "title": "Balkan – BOSNA",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2654318",
-   "date": "2027-01-06",
-   "time": "19:45",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Athletic Bilbao – Deportivo de A Coruña",
+   "comp": "НБА",
+   "title": "New Orleans Pelicans – Dallas Mavericks",
    "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_201",
-   "date": "2027-01-06",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Barca – Besiktas",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2654320",
-   "date": "2027-01-06",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "CE Europa – Real Madrid",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_203",
-   "date": "2027-01-07",
-   "time": "19:20",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Maccabi – Panathinaikos",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_204",
-   "date": "2027-01-07",
-   "time": "19:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Efes – Fenerbahce",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2654324",
-   "date": "2027-01-07",
-   "time": "20:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Castellón – Real Betis",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_202",
-   "date": "2027-01-07",
-   "time": "20:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Zalgiris – Paris",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2654321",
-   "date": "2027-01-07",
-   "time": "21:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Tenerife – Sevilla",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_206",
-   "date": "2027-01-07",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Valencia – Partizan",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_205",
-   "date": "2027-01-07",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Milan – Hapoel",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_210",
-   "date": "2027-01-07",
-   "time": "21:45",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Real – Olympiacos",
-   "via": "euroleague"
-  },
-  {
-   "extId": "sdb-2654319",
-   "date": "2027-01-07",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Valencia – Deportivo Alavés",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2654322",
-   "date": "2027-01-07",
-   "time": "22:00",
-   "sport": "fut",
-   "comp": "Купа на краля",
-   "title": "Sporting de Gijón – Barcelona",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "el-E2026_208",
-   "date": "2027-01-08",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Dubai – Bayern",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_207",
-   "date": "2027-01-08",
-   "time": "21:00",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Crvena – ASVEL",
-   "via": "euroleague"
-  },
-  {
-   "extId": "el-E2026_209",
-   "date": "2027-01-08",
-   "time": "21:30",
-   "sport": "bas",
-   "comp": "Евролига",
-   "title": "Baskonia – Virtus",
-   "via": "euroleague"
-  },
-  {
-   "extId": "bvf-65-2027-01-09-levski-sofia-pirin",
-   "date": "2027-01-09",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Levski-Sofia – Pirin",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2027-01-09-cska-slavia",
-   "date": "2027-01-09",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "CSKA – Slavia",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2027-01-09-neftohimik2010-deyasport",
-   "date": "2027-01-09",
-   "time": "19:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Neftohimik 2010 – Deya Sport",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2027-01-10-metalurg-beroe2016",
-   "date": "2027-01-10",
-   "time": "17:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Metalurg – Beroe 2016",
-   "via": "bvf"
-  },
-  {
-   "extId": "bvf-65-2027-01-10-montanavolley-lokomotivavia",
-   "date": "2027-01-10",
-   "time": "18:00",
-   "sport": "vol",
-   "comp": "Суперлига (волейбол)",
-   "title": "Montana Volley – Lokomotiv Avia",
-   "via": "bvf"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-xbLg4gbfPVr9aR2uCRki",
-   "date": "2026-12-28",
+   "extId": "ten-y5b7EAYlVVExDTYStTV4",
+   "date": "2026-12-29",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-28",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-28"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-28"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-28"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-28"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-28"
-    }
-   ]
-  },
   {
    "date": "2026-12-29",
    "links": [
