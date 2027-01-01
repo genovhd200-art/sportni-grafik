@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-31T07:32:48.978Z",
- "runDate": "2026-12-31",
+ "generatedAt": "2027-01-01T07:53:56.841Z",
+ "runDate": "2027-01-01",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2026-12-31",
+  "from": "2027-01-01",
   "to": "2027-01-10"
  },
  "sources": [
@@ -57,9 +57,9 @@
   },
   {
    "name": "thesportsdb · Първа лига",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "Първа лига: Първа лига: изчерпан лимит (429)"
+   "error": null
   },
   {
    "name": "thesportsdb · МЛС",
@@ -69,9 +69,9 @@
   },
   {
    "name": "thesportsdb · Лига на нациите",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Лига на нациите: Лига на нациите: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Купа на африканските нации",
@@ -87,15 +87,15 @@
   },
   {
    "name": "thesportsdb · НБЛ",
-   "ok": true,
-   "count": 6,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "НБЛ: НБЛ: изчерпан лимит (429)"
   },
   {
    "name": "thesportsdb · Формула 2",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null
+   "error": "Формула 2: Формула 2: изчерпан лимит (429)"
   },
   {
    "name": "euroleague",
@@ -118,7 +118,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 15,
+   "count": 11,
    "error": null
   },
   {
@@ -135,111 +135,59 @@
   }
  ],
  "totals": {
-  "fromSources": 130,
-  "added": 7,
+  "fromSources": 120,
+  "added": 4,
   "tennisNew": 1,
   "tennisPending": 18
  },
  "added": [
   {
-   "extId": "bb-520004",
-   "date": "2027-01-01",
-   "time": "01:00",
+   "extId": "bb-520008",
+   "date": "2027-01-02",
+   "time": "00:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Sacramento Kings – Brooklyn Nets",
+   "title": "Washington Wizards – San Antonio Spurs",
    "via": "api-basketball"
   },
   {
-   "extId": "sdb-2611833",
-   "date": "2027-01-09",
-   "time": "17:00",
+   "extId": "bb-520012",
+   "date": "2027-01-02",
+   "time": "03:30",
    "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC CSKA Sofia – BC Spartak Pleven",
-   "via": "thesportsdb"
+   "comp": "NBA",
+   "title": "Houston Rockets – Dallas Mavericks",
+   "via": "api-basketball"
   },
   {
-   "extId": "sdb-2611829",
-   "date": "2027-01-09",
-   "time": "18:00",
+   "extId": "bb-520013",
+   "date": "2027-01-02",
+   "time": "04:30",
    "sport": "bas",
-   "comp": "НБЛ",
-   "title": "Yambol – BC Lokomotiv Plovdiv",
-   "via": "thesportsdb"
+   "comp": "NBA",
+   "title": "Utah Jazz – Boston Celtics",
+   "via": "api-basketball"
   },
   {
-   "extId": "sdb-2611830",
-   "date": "2027-01-09",
-   "time": "18:00",
+   "extId": "bb-520014",
+   "date": "2027-01-02",
+   "time": "20:00",
    "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Minyor 2015 – BC Cherno More",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611831",
-   "date": "2027-01-09",
-   "time": "18:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Botev Vratsa – BC Rilski Sportist",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611832",
-   "date": "2027-01-09",
-   "time": "19:00",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Beroe – BC Shumen",
-   "via": "thesportsdb"
-  },
-  {
-   "extId": "sdb-2611828",
-   "date": "2027-01-10",
-   "time": "17:30",
-   "sport": "bas",
-   "comp": "НБЛ",
-   "title": "BC Levski Sofia – Polytechnica Dupnitsa",
-   "via": "thesportsdb"
+   "comp": "NBA",
+   "title": "Charlotte Hornets – Cleveland Cavaliers",
+   "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-6L9AJl49IjOCjNBB5wrz",
-   "date": "2026-12-31",
+   "extId": "ten-UtqnhoubpQLpRRbx9DoC",
+   "date": "2027-01-01",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
   }
  ],
  "sofascore": [
-  {
-   "date": "2026-12-31",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2026-12-31"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2026-12-31"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2026-12-31"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2026-12-31"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2026-12-31"
-    }
-   ]
-  },
   {
    "date": "2027-01-01",
    "links": [
