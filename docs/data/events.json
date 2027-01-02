@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T12:42:22.677Z",
+ "generatedAt": "2027-01-02T07:21:12.849Z",
  "from": "2027-01-01",
  "to": "2027-02-01",
  "timezone": "Europe/Sofia",
- "count": 347,
+ "count": 353,
  "events": [
   {
    "date": "2026-11-11",
@@ -491,6 +491,21 @@
   },
   {
    "source": "fill",
+   "extId": "bb-520015",
+   "date": "2027-01-03",
+   "time": "00:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Denver Nuggets – New York Knicks",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "source": "fill",
    "extId": "sdb-2602148",
    "date": "2027-01-03",
    "time": "02:00",
@@ -533,6 +548,81 @@
    "provisional": false,
    "via": "thesportsdb",
    "addedAt": "2026-12-21"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-520019",
+   "date": "2027-01-03",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Chicago Bulls – Los Angeles Lakers",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-520020",
+   "date": "2027-01-03",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Oklahoma City Thunder – Utah Jazz",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-520021",
+   "date": "2027-01-03",
+   "time": "03:30",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Golden State Warriors – Brooklyn Nets",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-520022",
+   "date": "2027-01-03",
+   "time": "04:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Phoenix Suns – Sacramento Kings",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "source": "fill",
+   "extId": "bb-520023",
+   "date": "2027-01-03",
+   "time": "05:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Portland Trail Blazers – Boston Celtics",
+   "p": 2,
+   "venue": "USA",
+   "round": "",
+   "provisional": false,
+   "via": "api-basketball",
+   "addedAt": "2027-01-02"
   },
   {
    "source": "football-data",
@@ -4615,5 +4705,6 @@
    "round": "кръг 23",
    "provisional": false
   }
- ]
+ ],
+ "lastFill": "2027-01-02"
 }

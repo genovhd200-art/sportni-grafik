@@ -1,16 +1,16 @@
 {
- "generatedAt": "2027-01-01T07:53:56.841Z",
- "runDate": "2027-01-01",
+ "generatedAt": "2027-01-02T07:21:12.849Z",
+ "runDate": "2027-01-02",
  "timezone": "Europe/Sofia",
  "window": {
-  "from": "2027-01-01",
+  "from": "2027-01-02",
   "to": "2027-01-10"
  },
  "sources": [
   {
    "name": "football-data",
    "ok": true,
-   "count": 85,
+   "count": 84,
    "error": null
   },
   {
@@ -81,9 +81,9 @@
   },
   {
    "name": "thesportsdb · НБА",
-   "ok": false,
-   "count": 0,
-   "error": "НБА: НБА: изчерпан лимит (429)"
+   "ok": true,
+   "count": 21,
+   "error": null
   },
   {
    "name": "thesportsdb · НБЛ",
@@ -118,7 +118,7 @@
   {
    "name": "api-basketball",
    "ok": true,
-   "count": 11,
+   "count": 16,
    "error": null
   },
   {
@@ -135,84 +135,91 @@
   }
  ],
  "totals": {
-  "fromSources": 120,
-  "added": 4,
-  "tennisNew": 1,
-  "tennisPending": 18
+  "fromSources": 145,
+  "added": 6,
+  "tennisNew": 3,
+  "tennisPending": 20
  },
  "added": [
   {
-   "extId": "bb-520008",
-   "date": "2027-01-02",
+   "extId": "bb-520015",
+   "date": "2027-01-03",
    "time": "00:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Washington Wizards – San Antonio Spurs",
+   "title": "Denver Nuggets – New York Knicks",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-520012",
-   "date": "2027-01-02",
+   "extId": "bb-520019",
+   "date": "2027-01-03",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Chicago Bulls – Los Angeles Lakers",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-520020",
+   "date": "2027-01-03",
+   "time": "03:00",
+   "sport": "bas",
+   "comp": "NBA",
+   "title": "Oklahoma City Thunder – Utah Jazz",
+   "via": "api-basketball"
+  },
+  {
+   "extId": "bb-520021",
+   "date": "2027-01-03",
    "time": "03:30",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Houston Rockets – Dallas Mavericks",
+   "title": "Golden State Warriors – Brooklyn Nets",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-520013",
-   "date": "2027-01-02",
-   "time": "04:30",
+   "extId": "bb-520022",
+   "date": "2027-01-03",
+   "time": "04:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Utah Jazz – Boston Celtics",
+   "title": "Phoenix Suns – Sacramento Kings",
    "via": "api-basketball"
   },
   {
-   "extId": "bb-520014",
-   "date": "2027-01-02",
-   "time": "20:00",
+   "extId": "bb-520023",
+   "date": "2027-01-03",
+   "time": "05:00",
    "sport": "bas",
    "comp": "NBA",
-   "title": "Charlotte Hornets – Cleveland Cavaliers",
+   "title": "Portland Trail Blazers – Boston Celtics",
    "via": "api-basketball"
   }
  ],
  "tennisNew": [
   {
-   "extId": "ten-UtqnhoubpQLpRRbx9DoC",
-   "date": "2027-01-01",
+   "extId": "ten-hU12j__leWco8QaoB3F-",
+   "date": "2027-01-02",
+   "time": "00:00",
+   "comp": "Тенис",
+   "title": "Елизара Янева — мач"
+  },
+  {
+   "extId": "ten-j6_dLkU9r-zEIevLvuw_",
+   "date": "2027-01-02",
    "time": "00:00",
    "comp": "Тенис",
    "title": "Адриан Андреев — мач"
+  },
+  {
+   "extId": "ten-rbFdPe1SAhCmJWDcRzx3",
+   "date": "2027-01-02",
+   "time": "00:00",
+   "comp": "Тенис",
+   "title": "PARTNER Mercedes – Benz PARTNERS"
   }
  ],
  "sofascore": [
-  {
-   "date": "2027-01-01",
-   "links": [
-    {
-     "sport": "football",
-     "url": "https://www.sofascore.com/football/2027-01-01"
-    },
-    {
-     "sport": "basketball",
-     "url": "https://www.sofascore.com/basketball/2027-01-01"
-    },
-    {
-     "sport": "volleyball",
-     "url": "https://www.sofascore.com/volleyball/2027-01-01"
-    },
-    {
-     "sport": "tennis",
-     "url": "https://www.sofascore.com/tennis/2027-01-01"
-    },
-    {
-     "sport": "motorsport",
-     "url": "https://www.sofascore.com/motorsport/2027-01-01"
-    }
-   ]
-  },
   {
    "date": "2027-01-02",
    "links": [

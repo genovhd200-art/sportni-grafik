@@ -13,19 +13,6 @@
   "foundAt": "2026-11-19"
  },
  {
-  "extId": "ten-g8S6o_9ZhgWSds4kxDS9",
-  "date": "2026-12-18",
-  "time": "00:00",
-  "sport": "ten",
-  "comp": "Тенис",
-  "title": "Адриан Андреев — мач",
-  "p": 2,
-  "note": "",
-  "provisional": true,
-  "ok": null,
-  "foundAt": "2026-12-18"
- },
- {
   "extId": "ten-OV4I4-_6WH2VLBHKhvnM",
   "date": "2026-12-20",
   "time": "00:00",
@@ -219,5 +206,44 @@
   "provisional": true,
   "ok": null,
   "foundAt": "2027-01-01"
+ },
+ {
+  "extId": "ten-hU12j__leWco8QaoB3F-",
+  "date": "2027-01-02",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Елизара Янева — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2027-01-02"
+ },
+ {
+  "extId": "ten-j6_dLkU9r-zEIevLvuw_",
+  "date": "2027-01-02",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "Адриан Андреев — мач",
+  "p": 2,
+  "note": "",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2027-01-02"
+ },
+ {
+  "extId": "ten-rbFdPe1SAhCmJWDcRzx3",
+  "date": "2027-01-02",
+  "time": "00:00",
+  "sport": "ten",
+  "comp": "Тенис",
+  "title": "PARTNER Mercedes – Benz PARTNERS",
+  "p": 2,
+  "note": "a among Hobart International entrants; 2026 champ Cocciaretto returns 1m read 2w ago TOURN",
+  "provisional": true,
+  "ok": null,
+  "foundAt": "2027-01-02"
  }
 ]
